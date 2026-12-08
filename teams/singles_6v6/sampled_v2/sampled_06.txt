@@ -1,0 +1,59 @@
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 50
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Power Gem
+- Sludge Wave
+- Mud Shot
+- Stealth Rock
+
+Primarina @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 28 HP / 28 Def / 10 Spe
+Modest Nature
+- Draining Kiss
+- Aqua Jet
+- Moonblast
+- Calm Mind
+
+Golisopod @ Golisopite
+Ability: Emergency Exit
+Level: 50
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Bulk Up
+- Leech Life
+- First Impression
+- Iron Head
+
+Cinderace @ Choice Scarf
+Ability: Libero
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Gunk Shot
+- Pyro Ball
+- U-turn
+- Sucker Punch
+
+Baxcalibur @ Life Orb
+Ability: Thermal Exchange
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Icicle Spear
+- Earthquake
+- Ice Shard
+- Swords Dance
+
+Rillaboom @ Miracle Seed
+Ability: Grassy Surge
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Spe
+Adamant Nature
+- Grassy Glide
+- High Horsepower
+- U-turn
+- Drum Beating

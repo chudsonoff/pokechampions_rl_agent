@@ -1,0 +1,30 @@
+# Belief search (depth 1) vs max_damage with the active-pair matchup features
+# (active_own/opp_offense/defense, GenericFeaturizer.strength) added to the value model;
+# otherwise as p3_belief_vs_maxdmg_strength (47% / 49% with team sums only), plus
+# mirror matches (both sides on the same team).
+# Models: scripts/value_grid.py --fractions 0.25 1 --out .../value_grid_active.
+battle_format: gen9championsbssregmc
+seed: 13
+n_games: 300
+mirror_matches: true
+concurrency: 4
+game_timeout_s: 300
+bots:
+  - label: bs_lr
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid_active/win_model_wide_td0.5.joblib
+  - label: bs_nn
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid_active/win_model_wide_net_td0.5.joblib
+  - max_damage
+pairings:
+  - [bs_lr, max_damage]
+  - [bs_nn, max_damage]
+teams:
+  - teams/singles_6v6/sampled/sampled_20.txt
+  - teams/singles_6v6/sampled/sampled_21.txt
+  - teams/singles_6v6/sampled/sampled_22.txt
+  - teams/singles_6v6/sampled/sampled_23.txt
+  - teams/singles_6v6/sampled/sampled_24.txt

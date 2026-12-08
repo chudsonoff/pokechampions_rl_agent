@@ -1,0 +1,59 @@
+Baxcalibur @ Baxcalibrite
+Ability: Thermal Exchange
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Jolly Nature
+- Icicle Crash
+- Earthquake
+- Ice Shard
+- Glaive Rush
+
+Pawmot @ Focus Sash
+Ability: Iron Fist
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Double Shock
+- Fake Out
+- Revival Blessing
+- Close Combat
+
+Rotom-Wash @ Leftovers
+Ability: Levitate
+Level: 50
+EVs: 32 HP / 2 Def / 32 SpA
+Modest Nature
+- Hydro Pump
+- Trick
+- Volt Switch
+- Thunderbolt
+
+Umbreon @ Rocky Helmet
+Ability: Inner Focus
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Bold Nature
+- Foul Play
+- Yawn
+- Substitute
+- Protect
+
+Corviknight @ Sitrus Berry
+Ability: Pressure
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- Curse
+- Body Press
+- Bulk Up
+- Defog
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 50
+EVs: 29 HP / 18 SpA / 11 SpD / 8 Spe
+Modest Nature
+- Recover
+- Thunderbolt
+- Make It Rain
+- Shadow Ball

@@ -1,0 +1,18 @@
+# Sanity check for the speed_switch heuristic bot (bots/speed_switch.py) before it is
+# used as a behaviour policy for the offline dataset: does it play error-free games and
+# how does it rank against random and max_damage? Bring-3-of-6 on the 5 held-out
+# sampled_v2 teams, mirrors included (25 team assignments, 4 games each per pairing).
+battle_format: gen9championsbssregmc
+seed: 0
+n_games: 100
+concurrency: 3
+bots:
+  - random
+  - max_damage
+  - speed_switch
+teams:
+  - teams/singles_6v6/sampled_v2/sampled_20.txt
+  - teams/singles_6v6/sampled_v2/sampled_21.txt
+  - teams/singles_6v6/sampled_v2/sampled_22.txt
+  - teams/singles_6v6/sampled_v2/sampled_23.txt
+  - teams/singles_6v6/sampled_v2/sampled_24.txt

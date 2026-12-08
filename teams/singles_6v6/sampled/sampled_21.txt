@@ -1,0 +1,59 @@
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Outrage
+- Dragon Tail
+- Earthquake
+- Scale Shot
+
+Charizard @ Charizardite Y
+Ability: Solar Power
+Level: 50
+EVs: 32 HP / 13 Def / 21 SpA
+Modest Nature
+- Solar Beam
+- Flamethrower
+- Air Slash
+- Dragon Pulse
+
+Primarina @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 28 HP / 28 Def / 10 Spe
+Modest Nature
+- Flip Turn
+- Aqua Jet
+- Encore
+- Moonblast
+
+Hippowdon @ Sitrus Berry
+Ability: Sand Stream
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- Yawn
+- Stealth Rock
+- Whirlwind
+- Earthquake
+
+Archaludon @ Air Balloon
+Ability: Stamina
+Level: 50
+EVs: 32 HP / 13 Def / 18 SpD / 3 Spe
+Bold Nature
+- Electro Shot
+- Draco Meteor
+- Dragon Tail
+- Dark Pulse
+
+Greninja @ Focus Sash
+Ability: Protean
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Ice Beam
+- Sludge Wave
+- Toxic Spikes
+- Dark Pulse

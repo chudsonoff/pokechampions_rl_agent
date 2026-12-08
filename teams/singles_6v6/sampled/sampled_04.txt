@@ -1,0 +1,59 @@
+Golisopod @ Golisopite
+Ability: Emergency Exit
+Level: 50
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Swords Dance
+- First Impression
+- Iron Head
+- Leech Life
+
+Archaludon @ Sitrus Berry
+Ability: Stamina
+Level: 50
+EVs: 32 HP / 13 Def / 18 SpD / 3 Spe
+Bold Nature
+- Flash Cannon
+- Stealth Rock
+- Dragon Tail
+- Thunderbolt
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+Level: 50
+EVs: 32 HP / 23 Def / 11 SpD
+Relaxed Nature
+- U-turn
+- Surf
+- Tailwind
+- Ice Beam
+
+Ninetales-Alola @ Light Clay
+Ability: Snow Warning
+Level: 50
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Draining Kiss
+- Freeze-Dry
+- Encore
+- Blizzard
+
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Poison Jab
+- Earthquake
+- Outrage
+- Fire Fang
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 50
+EVs: 29 HP / 18 SpA / 11 SpD / 8 Spe
+Modest Nature
+- Shadow Ball
+- Recover
+- Make It Rain
+- Focus Blast

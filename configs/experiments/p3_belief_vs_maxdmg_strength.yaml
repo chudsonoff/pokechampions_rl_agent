@@ -1,0 +1,29 @@
+# Belief search vs max_damage with the team matchup strength features
+# (own/opp offense and defense, GenericFeaturizer.strength) in the value model; same v1
+# held-out teams as p3_belief_vs_maxdmg_fixed (52.1% without them, wide logistic TD(0.5)).
+# Models: scripts/value_grid.py --fractions 0.25 1 --out .../value_grid_strength.
+battle_format: gen9championsbssregmc
+seed: 13
+n_games: 240
+mirror_matches: false
+concurrency: 4
+game_timeout_s: 300
+bots:
+  - label: bs_lr
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid_strength/win_model_wide_td0.5.joblib
+  - label: bs_nn
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid_strength/win_model_wide_net_td0.5.joblib
+  - max_damage
+pairings:
+  - [bs_lr, max_damage]
+  - [bs_nn, max_damage]
+teams:
+  - teams/singles_6v6/sampled/sampled_20.txt
+  - teams/singles_6v6/sampled/sampled_21.txt
+  - teams/singles_6v6/sampled/sampled_22.txt
+  - teams/singles_6v6/sampled/sampled_23.txt
+  - teams/singles_6v6/sampled/sampled_24.txt

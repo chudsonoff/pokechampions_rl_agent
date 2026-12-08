@@ -1,0 +1,59 @@
+Volcarona @ Sitrus Berry
+Ability: Flame Body
+Level: 50
+EVs: 32 HP / 20 SpA / 14 Spe
+Modest Nature
+- Fiery Dance
+- Morning Sun
+- Giga Drain
+- Will-O-Wisp
+
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Dragon Tail
+- Outrage
+- Earthquake
+- Rock Tomb
+
+Lucario @ Lucarionite Z
+Ability: Inner Focus
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Dark Pulse
+- Nasty Plot
+- Steel Beam
+- Aura Sphere
+
+Meowscarada @ Focus Sash
+Ability: Protean
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Knock Off
+- Triple Axel
+- U-turn
+- Throat Chop
+
+Ninetales-Alola @ Light Clay
+Ability: Snow Warning
+Level: 50
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Aurora Veil
+- Freeze-Dry
+- Encore
+- Blizzard
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 50
+EVs: 29 HP / 18 SpA / 11 SpD / 8 Spe
+Modest Nature
+- Nasty Plot
+- Shadow Ball
+- Recover
+- Make It Rain

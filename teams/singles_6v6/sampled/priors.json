@@ -1,0 +1,2097 @@
+{
+ "stem": "gen9championsbssregmc_1760_2026-09",
+ "seed": 0,
+ "team_size": 6,
+ "min_weight": 30.0,
+ "top_n_moves": 10,
+ "entries": [
+  {
+   "entry": "Salamence-Mega",
+   "species": "Salamence",
+   "weight": 276.6790259250439,
+   "item": "Salamencite",
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "doubleedge",
+     80.09965104380062
+    ],
+    [
+     "earthquake",
+     71.74594363083786
+    ],
+    [
+     "dragondance",
+     71.26598780216183
+    ],
+    [
+     "roost",
+     63.80480084760952
+    ],
+    [
+     "dracometeor",
+     25.797999961940164
+    ],
+    [
+     "fireblast",
+     19.613268089464103
+    ],
+    [
+     "flamethrower",
+     16.19518852723242
+    ],
+    [
+     "hypervoice",
+     15.779921172951326
+    ],
+    [
+     "substitute",
+     6.676403294321135
+    ],
+    [
+     "outrage",
+     6.187864309867423
+    ]
+   ]
+  },
+  {
+   "entry": "Primarina",
+   "species": "Primarina",
+   "weight": 213.0757377341891,
+   "item": "Leftovers",
+   "ability": "Torrent",
+   "nature": "Modest",
+   "sp": {
+    "hp": 28,
+    "atk": 0,
+    "def": 28,
+    "spa": 0,
+    "spd": 0,
+    "spe": 10
+   },
+   "moves": [
+    [
+     "moonblast",
+     95.87672776355636
+    ],
+    [
+     "sparklingaria",
+     84.26477489958752
+    ],
+    [
+     "aquajet",
+     66.26151140650256
+    ],
+    [
+     "encore",
+     52.64449807006211
+    ],
+    [
+     "calmmind",
+     28.00029791979452
+    ],
+    [
+     "flipturn",
+     20.918542027464426
+    ],
+    [
+     "surf",
+     9.798581733177878
+    ],
+    [
+     "rest",
+     7.496005962764026
+    ],
+    [
+     "drainingkiss",
+     4.618365136276981
+    ],
+    [
+     "perishsong",
+     3.6378134636300734
+    ]
+   ]
+  },
+  {
+   "entry": "Gholdengo",
+   "species": "Gholdengo",
+   "weight": 190.43316739997834,
+   "item": "Air Balloon",
+   "ability": "Good as Gold",
+   "nature": "Modest",
+   "sp": {
+    "hp": 29,
+    "atk": 0,
+    "def": 0,
+    "spa": 18,
+    "spd": 11,
+    "spe": 8
+   },
+   "moves": [
+    [
+     "shadowball",
+     99.50685705866407
+    ],
+    [
+     "makeitrain",
+     96.02655326584582
+    ],
+    [
+     "nastyplot",
+     86.96669434278658
+    ],
+    [
+     "recover",
+     73.93325755968091
+    ],
+    [
+     "thunderbolt",
+     14.525967883287967
+    ],
+    [
+     "focusblast",
+     8.004810873645154
+    ],
+    [
+     "trick",
+     5.488496898919272
+    ],
+    [
+     "dazzlinggleam",
+     4.252190858813043
+    ],
+    [
+     "memento",
+     2.4968725585467935
+    ],
+    [
+     "flashcannon",
+     2.427667022727934
+    ]
+   ]
+  },
+  {
+   "entry": "Garchomp",
+   "species": "Garchomp",
+   "weight": 187.53411947026575,
+   "item": "Choice Scarf",
+   "ability": "Rough Skin",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "earthquake",
+     99.33616359725919
+    ],
+    [
+     "dragontail",
+     44.614951970780865
+    ],
+    [
+     "outrage",
+     41.406346128532604
+    ],
+    [
+     "rocktomb",
+     39.820879440788225
+    ],
+    [
+     "poisonjab",
+     23.934536468352466
+    ],
+    [
+     "scaleshot",
+     18.067546075399285
+    ],
+    [
+     "rockslide",
+     11.355515191456966
+    ],
+    [
+     "firefang",
+     6.055839143383235
+    ],
+    [
+     "dragonclaw",
+     4.1794983784902655
+    ],
+    [
+     "stoneedge",
+     3.5703786099764034
+    ]
+   ]
+  },
+  {
+   "entry": "Golisopod-Mega",
+   "species": "Golisopod",
+   "weight": 179.13766156591873,
+   "item": "Golisopite",
+   "ability": "Emergency Exit",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "ironhead",
+     67.1222638361642
+    ],
+    [
+     "firstimpression",
+     57.75113712549273
+    ],
+    [
+     "suckerpunch",
+     53.318102557410214
+    ],
+    [
+     "leechlife",
+     47.98018757047442
+    ],
+    [
+     "uturn",
+     37.512665785890654
+    ],
+    [
+     "drillrun",
+     30.742665487013905
+    ],
+    [
+     "closecombat",
+     29.318773715059443
+    ],
+    [
+     "swordsdance",
+     27.463492023904188
+    ],
+    [
+     "aquajet",
+     21.98748524110687
+    ],
+    [
+     "bulkup",
+     14.47244185244054
+    ]
+   ]
+  },
+  {
+   "entry": "Hippowdon",
+   "species": "Hippowdon",
+   "weight": 156.51244286281025,
+   "item": "Sitrus Berry",
+   "ability": "Sand Stream",
+   "nature": "Impish",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "earthquake",
+     99.25530174745415
+    ],
+    [
+     "yawn",
+     89.83561001946539
+    ],
+    [
+     "stealthrock",
+     85.15845610303478
+    ],
+    [
+     "whirlwind",
+     56.052941725296066
+    ],
+    [
+     "slackoff",
+     55.7263084802311
+    ],
+    [
+     "icefang",
+     3.8201306887701496
+    ],
+    [
+     "protect",
+     3.4342572463534733
+    ],
+    [
+     "roar",
+     2.8294248313768344
+    ],
+    [
+     "firefang",
+     1.6492477237877325
+    ],
+    [
+     "rocktomb",
+     1.026915401759006
+    ]
+   ]
+  },
+  {
+   "entry": "Archaludon",
+   "species": "Archaludon",
+   "weight": 152.6914741127381,
+   "item": "Sitrus Berry",
+   "ability": "Stamina",
+   "nature": "Bold",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 13,
+    "spa": 0,
+    "spd": 18,
+    "spe": 3
+   },
+   "moves": [
+    [
+     "dracometeor",
+     80.84309226018486
+    ],
+    [
+     "thunderbolt",
+     66.15358641276138
+    ],
+    [
+     "stealthrock",
+     65.82379812715564
+    ],
+    [
+     "flashcannon",
+     53.536828796386914
+    ],
+    [
+     "roar",
+     33.425370056702405
+    ],
+    [
+     "electroshot",
+     23.69107107986538
+    ],
+    [
+     "dragontail",
+     15.33966121238131
+    ],
+    [
+     "darkpulse",
+     12.288268549151416
+    ],
+    [
+     "dragonpulse",
+     12.061800747246137
+    ],
+    [
+     "aurasphere",
+     10.803773462689165
+    ]
+   ]
+  },
+  {
+   "entry": "Lucario-Mega-Z",
+   "species": "Lucario",
+   "weight": 138.28281518267025,
+   "item": "Lucarionite Z",
+   "ability": "Inner Focus",
+   "nature": "Timid",
+   "sp": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "nastyplot",
+     87.45706224010128
+    ],
+    [
+     "aurasphere",
+     76.97575124187962
+    ],
+    [
+     "flashcannon",
+     76.27983082451804
+    ],
+    [
+     "darkpulse",
+     69.75027296688064
+    ],
+    [
+     "vacuumwave",
+     32.281268580566056
+    ],
+    [
+     "steelbeam",
+     24.983745303089187
+    ],
+    [
+     "shadowball",
+     15.111943916734122
+    ],
+    [
+     "focusblast",
+     9.868269332429044
+    ],
+    [
+     "psychic",
+     2.2245345789967153
+    ],
+    [
+     "dragonpulse",
+     1.8707672753645217
+    ]
+   ]
+  },
+  {
+   "entry": "Mimikyu",
+   "species": "Mimikyu",
+   "weight": 102.75975204566708,
+   "item": "Life Orb",
+   "ability": "Disguise",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "playrough",
+     99.55842636546942
+    ],
+    [
+     "shadowsneak",
+     92.58088833653017
+    ],
+    [
+     "swordsdance",
+     86.47626974680023
+    ],
+    [
+     "shadowclaw",
+     57.93404708285265
+    ],
+    [
+     "curse",
+     22.805857585600503
+    ],
+    [
+     "woodhammer",
+     16.413934407725126
+    ],
+    [
+     "trickroom",
+     9.771172072689161
+    ],
+    [
+     "destinybond",
+     4.475174792502284
+    ],
+    [
+     "drainpunch",
+     2.728728056942252
+    ],
+    [
+     "trick",
+     1.8464434803080474
+    ]
+   ]
+  },
+  {
+   "entry": "Rillaboom",
+   "species": "Rillaboom",
+   "weight": 100.6754832214294,
+   "item": "Miracle Seed",
+   "ability": "Grassy Surge",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 2
+   },
+   "moves": [
+    [
+     "grassyglide",
+     95.41874452803437
+    ],
+    [
+     "uturn",
+     72.85176701870527
+    ],
+    [
+     "highhorsepower",
+     55.532910158779316
+    ],
+    [
+     "woodhammer",
+     52.40518379698543
+    ],
+    [
+     "knockoff",
+     50.8667081663438
+    ],
+    [
+     "drumbeating",
+     26.325090380785287
+    ],
+    [
+     "swordsdance",
+     10.45637939980765
+    ],
+    [
+     "drainpunch",
+     6.330202710692418
+    ],
+    [
+     "leechseed",
+     4.84335069577145
+    ],
+    [
+     "superpower",
+     4.81360930348771
+    ]
+   ]
+  },
+  {
+   "entry": "Meowscarada",
+   "species": "Meowscarada",
+   "weight": 87.93043973439275,
+   "item": "Choice Scarf",
+   "ability": "Protean",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "flowertrick",
+     98.47503550129767
+    ],
+    [
+     "tripleaxel",
+     93.5557715481053
+    ],
+    [
+     "knockoff",
+     76.58188197703
+    ],
+    [
+     "uturn",
+     65.273983324873
+    ],
+    [
+     "suckerpunch",
+     20.355486447686907
+    ],
+    [
+     "throatchop",
+     7.288120505303196
+    ],
+    [
+     "thunderpunch",
+     6.22062919641032
+    ],
+    [
+     "foulplay",
+     5.0002514224537835
+    ],
+    [
+     "aurasphere",
+     2.884957771826352
+    ],
+    [
+     "lowkick",
+     2.396768464538278
+    ]
+   ]
+  },
+  {
+   "entry": "Corviknight",
+   "species": "Corviknight",
+   "weight": 84.51013217756315,
+   "item": "Rocky Helmet",
+   "ability": "Pressure",
+   "nature": "Impish",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "roost",
+     96.7761463541253
+    ],
+    [
+     "uturn",
+     73.38558865977835
+    ],
+    [
+     "bodypress",
+     63.837098982665815
+    ],
+    [
+     "irondefense",
+     56.56836674118691
+    ],
+    [
+     "ironhead",
+     29.972335059770113
+    ],
+    [
+     "defog",
+     25.409819342637753
+    ],
+    [
+     "bravebird",
+     23.81811200195472
+    ],
+    [
+     "bulkup",
+     12.134691031072292
+    ],
+    [
+     "curse",
+     7.961299880698466
+    ],
+    [
+     "taunt",
+     4.610603525916558
+    ]
+   ]
+  },
+  {
+   "entry": "Baxcalibur",
+   "species": "Baxcalibur",
+   "weight": 75.22138600066216,
+   "item": "Focus Sash",
+   "ability": "Thermal Exchange",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "earthquake",
+     97.87088041355302
+    ],
+    [
+     "glaiverush",
+     89.86178239546884
+    ],
+    [
+     "iceshard",
+     88.73687737673721
+    ],
+    [
+     "iciclecrash",
+     54.35034128580398
+    ],
+    [
+     "swordsdance",
+     29.237161143011217
+    ],
+    [
+     "dragondance",
+     18.359443383835725
+    ],
+    [
+     "iciclespear",
+     15.72313530042959
+    ],
+    [
+     "thunderfang",
+     2.618742132491618
+    ],
+    [
+     "scaleshot",
+     0.8505078993993042
+    ],
+    [
+     "ironhead",
+     0.7263624454688152
+    ]
+   ]
+  },
+  {
+   "entry": "Basculegion",
+   "species": "Basculegion",
+   "weight": 74.40382073270597,
+   "item": "Choice Scarf",
+   "ability": "Adaptability",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "lastrespects",
+     97.24313580842781
+    ],
+    [
+     "wavecrash",
+     95.00154358296821
+    ],
+    [
+     "aquajet",
+     91.5396057523878
+    ],
+    [
+     "flipturn",
+     88.5881833827275
+    ],
+    [
+     "liquidation",
+     6.820463663633821
+    ],
+    [
+     "icefang",
+     3.927260887385324
+    ],
+    [
+     "psychicfangs",
+     2.390746420655671
+    ],
+    [
+     "crunch",
+     1.8193623250086828
+    ],
+    [
+     "endeavor",
+     1.4351437672814336
+    ],
+    [
+     "phantomforce",
+     1.2767863013013616
+    ]
+   ]
+  },
+  {
+   "entry": "Ninetales-Alola",
+   "species": "Ninetales-Alola",
+   "weight": 67.79317171110337,
+   "item": "Light Clay",
+   "ability": "Snow Warning",
+   "nature": "Timid",
+   "sp": {
+    "hp": 1,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "auroraveil",
+     97.0825032635246
+    ],
+    [
+     "freezedry",
+     83.30346231077367
+    ],
+    [
+     "encore",
+     80.98734906223983
+    ],
+    [
+     "blizzard",
+     56.54205986009109
+    ],
+    [
+     "moonblast",
+     43.36944484090159
+    ],
+    [
+     "snowscape",
+     9.991889149078526
+    ],
+    [
+     "drainingkiss",
+     7.5425051514697685
+    ],
+    [
+     "mistyterrain",
+     4.277180753680704
+    ],
+    [
+     "painsplit",
+     2.640506220352454
+    ],
+    [
+     "roar",
+     2.346913080084922
+    ]
+   ]
+  },
+  {
+   "entry": "Glimmora",
+   "species": "Glimmora",
+   "weight": 67.68492651224285,
+   "item": "Focus Sash",
+   "ability": "Toxic Debris",
+   "nature": "Timid",
+   "sp": {
+    "hp": 1,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "powergem",
+     81.1110931949549
+    ],
+    [
+     "stealthrock",
+     70.84630268884041
+    ],
+    [
+     "earthpower",
+     50.72882602431346
+    ],
+    [
+     "sludgewave",
+     37.67227839723359
+    ],
+    [
+     "mudshot",
+     36.619870172975894
+    ],
+    [
+     "sludgebomb",
+     36.54480850032301
+    ],
+    [
+     "mortalspin",
+     25.625241177020303
+    ],
+    [
+     "energyball",
+     24.228363953798514
+    ],
+    [
+     "memento",
+     6.822824691868825
+    ],
+    [
+     "dazzlinggleam",
+     5.640278231031744
+    ]
+   ]
+  },
+  {
+   "entry": "Aegislash",
+   "species": "Aegislash",
+   "weight": 66.05041819106907,
+   "item": "Leftovers",
+   "ability": "Stance Change",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "shadowsneak",
+     95.31780930411531
+    ],
+    [
+     "kingsshield",
+     79.60203473804424
+    ],
+    [
+     "poltergeist",
+     47.01959527899749
+    ],
+    [
+     "shadowball",
+     39.25639580985138
+    ],
+    [
+     "swordsdance",
+     34.79923620140538
+    ],
+    [
+     "sacredsword",
+     27.014973423018755
+    ],
+    [
+     "closecombat",
+     25.499654796329555
+    ],
+    [
+     "ironhead",
+     19.88869875081965
+    ],
+    [
+     "flashcannon",
+     18.97514438294607
+    ],
+    [
+     "shadowclaw",
+     7.898849681228188
+    ]
+   ]
+  },
+  {
+   "entry": "Garchomp-Mega-Z",
+   "species": "Garchomp",
+   "weight": 51.234787758168586,
+   "item": "Garchompite Z",
+   "ability": "Rough Skin",
+   "nature": "Timid",
+   "sp": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "flamethrower",
+     75.56178088393048
+    ],
+    [
+     "dracometeor",
+     73.7831850320632
+    ],
+    [
+     "earthpower",
+     73.24036026304081
+    ],
+    [
+     "powergem",
+     57.493297648363836
+    ],
+    [
+     "dragonpulse",
+     34.57509704335991
+    ],
+    [
+     "fireblast",
+     18.674415118656622
+    ],
+    [
+     "stealthrock",
+     14.158160923373181
+    ],
+    [
+     "substitute",
+     10.346232446518158
+    ],
+    [
+     "earthquake",
+     8.066421129239403
+    ],
+    [
+     "surf",
+     7.9190073238004635
+    ]
+   ]
+  },
+  {
+   "entry": "Rotom-Wash",
+   "species": "Rotom-Wash",
+   "weight": 50.102841891850446,
+   "item": "Leftovers",
+   "ability": "Levitate",
+   "nature": "Modest",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 2,
+    "spa": 32,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "voltswitch",
+     96.71579274187337
+    ],
+    [
+     "hydropump",
+     96.00020405038951
+    ],
+    [
+     "willowisp",
+     91.39425661846961
+    ],
+    [
+     "painsplit",
+     37.448050611558614
+    ],
+    [
+     "thunderbolt",
+     37.43431204199215
+    ],
+    [
+     "discharge",
+     10.549941311205817
+    ],
+    [
+     "thunderwave",
+     8.9037626109063
+    ],
+    [
+     "lightscreen",
+     7.825701277637345
+    ],
+    [
+     "electroweb",
+     4.986825110969334
+    ],
+    [
+     "trick",
+     3.190135020137089
+    ]
+   ]
+  },
+  {
+   "entry": "Pawmot",
+   "species": "Pawmot",
+   "weight": 49.85936318143552,
+   "item": "Focus Sash",
+   "ability": "Iron Fist",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "doubleshock",
+     96.5226108131089
+    ],
+    [
+     "revivalblessing",
+     86.27387960645689
+    ],
+    [
+     "closecombat",
+     76.19517177438931
+    ],
+    [
+     "icepunch",
+     68.83313253110681
+    ],
+    [
+     "machpunch",
+     45.942584942101306
+    ],
+    [
+     "fakeout",
+     8.727507999785404
+    ],
+    [
+     "nuzzle",
+     5.680160382507305
+    ],
+    [
+     "firepunch",
+     3.320289329758299
+    ],
+    [
+     "upperhand",
+     1.7542362468520571
+    ],
+    [
+     "encore",
+     1.7053434170508328
+    ]
+   ]
+  },
+  {
+   "entry": "Kingambit",
+   "species": "Kingambit",
+   "weight": 45.079146947331935,
+   "item": "Black Glasses",
+   "ability": "Supreme Overlord",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 32,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "suckerpunch",
+     99.6273881484842
+    ],
+    [
+     "kowtowcleave",
+     97.64914141883908
+    ],
+    [
+     "ironhead",
+     77.44815946832598
+    ],
+    [
+     "swordsdance",
+     58.351093289014266
+    ],
+    [
+     "lowkick",
+     30.618225335202105
+    ],
+    [
+     "brickbreak",
+     15.978099305167712
+    ],
+    [
+     "metalburst",
+     12.886453657651732
+    ],
+    [
+     "taunt",
+     2.2368866265206075
+    ],
+    [
+     "guillotine",
+     1.7770377777323987
+    ],
+    [
+     "throatchop",
+     1.5616054715525165
+    ]
+   ]
+  },
+  {
+   "entry": "Indeedee",
+   "species": "Indeedee",
+   "weight": 43.932331856337974,
+   "item": "Terrain Extender",
+   "ability": "Psychic Surge",
+   "nature": "Timid",
+   "sp": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "expandingforce",
+     99.88536120089495
+    ],
+    [
+     "encore",
+     75.71969120031632
+    ],
+    [
+     "mysticalfire",
+     75.03600330628566
+    ],
+    [
+     "dazzlinggleam",
+     45.89471489503391
+    ],
+    [
+     "healingwish",
+     34.623580614137694
+    ],
+    [
+     "hypervoice",
+     20.512786667371586
+    ],
+    [
+     "trickroom",
+     16.91843845385741
+    ],
+    [
+     "trick",
+     11.832460227905521
+    ],
+    [
+     "shadowball",
+     4.082272914470101
+    ],
+    [
+     "calmmind",
+     3.227364405609744
+    ]
+   ]
+  },
+  {
+   "entry": "Baxcalibur-Mega",
+   "species": "Baxcalibur",
+   "weight": 44.578766854105325,
+   "item": "Baxcalibrite",
+   "ability": "Thermal Exchange",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 1,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 1,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "earthquake",
+     86.54355173845848
+    ],
+    [
+     "glaiverush",
+     76.06584604253285
+    ],
+    [
+     "iceshard",
+     75.22322334119276
+    ],
+    [
+     "dragondance",
+     49.73724373094559
+    ],
+    [
+     "iciclecrash",
+     46.780651842602374
+    ],
+    [
+     "swordsdance",
+     27.171191510672884
+    ],
+    [
+     "iciclespear",
+     15.91885406281483
+    ],
+    [
+     "scaleshot",
+     3.958189301157161
+    ],
+    [
+     "thunderfang",
+     3.3186519300444672
+    ],
+    [
+     "brickbreak",
+     3.2122235743046605
+    ]
+   ]
+  },
+  {
+   "entry": "Greninja",
+   "species": "Greninja",
+   "weight": 43.87458915560613,
+   "item": "Focus Sash",
+   "ability": "Protean",
+   "nature": "Timid",
+   "sp": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "icebeam",
+     96.06797199167299
+    ],
+    [
+     "sludgewave",
+     71.07264377150278
+    ],
+    [
+     "mudshot",
+     52.059526749048516
+    ],
+    [
+     "toxicspikes",
+     51.97793867936854
+    ],
+    [
+     "darkpulse",
+     41.08286819961973
+    ],
+    [
+     "surf",
+     30.04450331727258
+    ],
+    [
+     "watershuriken",
+     24.788428291631817
+    ],
+    [
+     "hydropump",
+     6.137690689878541
+    ],
+    [
+     "gunkshot",
+     5.84206081920284
+    ],
+    [
+     "uturn",
+     5.145447843579631
+    ]
+   ]
+  },
+  {
+   "entry": "Volcarona",
+   "species": "Volcarona",
+   "weight": 41.321477747957644,
+   "item": "Sitrus Berry",
+   "ability": "Flame Body",
+   "nature": "Modest",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 0,
+    "spa": 20,
+    "spd": 0,
+    "spe": 14
+   },
+   "moves": [
+    [
+     "quiverdance",
+     92.97516476615601
+    ],
+    [
+     "fierydance",
+     82.06369526344639
+    ],
+    [
+     "gigadrain",
+     76.44356311948293
+    ],
+    [
+     "morningsun",
+     50.642861156934735
+    ],
+    [
+     "bugbuzz",
+     40.4770500987118
+    ],
+    [
+     "flamethrower",
+     8.793315995574279
+    ],
+    [
+     "rest",
+     6.236031466237583
+    ],
+    [
+     "willowisp",
+     5.815621035626011
+    ],
+    [
+     "psychic",
+     5.712493545800338
+    ],
+    [
+     "substitute",
+     5.380515208649306
+    ]
+   ]
+  },
+  {
+   "entry": "Umbreon",
+   "species": "Umbreon",
+   "weight": 40.9515444999166,
+   "item": "Leftovers",
+   "ability": "Inner Focus",
+   "nature": "Bold",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 32,
+    "spa": 0,
+    "spd": 2,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "foulplay",
+     99.70773922551611
+    ],
+    [
+     "wish",
+     88.60029847838625
+    ],
+    [
+     "protect",
+     82.54835054837861
+    ],
+    [
+     "yawn",
+     79.72131426904045
+    ],
+    [
+     "toxic",
+     19.980145531042886
+    ],
+    [
+     "moonlight",
+     11.38489389130816
+    ],
+    [
+     "detect",
+     7.141507415417039
+    ],
+    [
+     "substitute",
+     6.025733524007124
+    ],
+    [
+     "taunt",
+     2.660979266822516
+    ],
+    [
+     "batonpass",
+     0.7443295090040738
+    ]
+   ]
+  },
+  {
+   "entry": "Sneasler",
+   "species": "Sneasler",
+   "weight": 39.00351142598406,
+   "item": "Psychic Seed",
+   "ability": "Unburden",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "closecombat",
+     98.22178940970008
+    ],
+    [
+     "direclaw",
+     95.25125360390285
+    ],
+    [
+     "swordsdance",
+     63.37368807684363
+    ],
+    [
+     "throatchop",
+     42.877232290810845
+    ],
+    [
+     "fakeout",
+     30.86145775242172
+    ],
+    [
+     "firepunch",
+     26.375769422294823
+    ],
+    [
+     "acrobatics",
+     11.234954792966436
+    ],
+    [
+     "uturn",
+     10.768116059048996
+    ],
+    [
+     "toxicspikes",
+     6.0236579464000775
+    ],
+    [
+     "rockslide",
+     2.243745374859689
+    ]
+   ]
+  },
+  {
+   "entry": "Gengar-Mega",
+   "species": "Gengar",
+   "weight": 35.7417385400303,
+   "item": "Gengarite",
+   "ability": "Cursed Body",
+   "nature": "Timid",
+   "sp": {
+    "hp": 14,
+    "atk": 0,
+    "def": 0,
+    "spa": 20,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "shadowball",
+     82.02828809305856
+    ],
+    [
+     "sludgewave",
+     60.487299396840356
+    ],
+    [
+     "protect",
+     59.0720684460703
+    ],
+    [
+     "icywind",
+     33.95045293862012
+    ],
+    [
+     "destinybond",
+     31.167065959163992
+    ],
+    [
+     "perishsong",
+     29.809714410086226
+    ],
+    [
+     "sludgebomb",
+     22.634462517668627
+    ],
+    [
+     "energyball",
+     22.00938174677591
+    ],
+    [
+     "hex",
+     15.726342877227253
+    ],
+    [
+     "willowisp",
+     15.512734261596394
+    ]
+   ]
+  },
+  {
+   "entry": "Cinderace",
+   "species": "Cinderace",
+   "weight": 34.79156981032193,
+   "item": "Choice Scarf",
+   "ability": "Libero",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "pyroball",
+     99.47480204681928
+    ],
+    [
+     "highjumpkick",
+     83.6359843428676
+    ],
+    [
+     "gunkshot",
+     75.9498364169233
+    ],
+    [
+     "uturn",
+     58.04791185328577
+    ],
+    [
+     "suckerpunch",
+     53.654870594332934
+    ],
+    [
+     "ironhead",
+     1.8485808255373875
+    ],
+    [
+     "electroball",
+     1.6241837585039536
+    ],
+    [
+     "counter",
+     1.557172924871508
+    ],
+    [
+     "doubleedge",
+     1.4095166068769878
+    ],
+    [
+     "zenheadbutt",
+     1.0520533981606688
+    ]
+   ]
+  },
+  {
+   "entry": "Charizard-Mega-Y",
+   "species": "Charizard",
+   "weight": 34.86610781332618,
+   "item": "Charizardite Y",
+   "ability": "Solar Power",
+   "nature": "Modest",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 13,
+    "spa": 21,
+    "spd": 0,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "solarbeam",
+     96.62570590671876
+    ],
+    [
+     "flamethrower",
+     80.67283260630862
+    ],
+    [
+     "roost",
+     66.17026718008061
+    ],
+    [
+     "dragonpulse",
+     52.09610356872117
+    ],
+    [
+     "overheat",
+     28.8540284888909
+    ],
+    [
+     "airslash",
+     26.79845722191534
+    ],
+    [
+     "flamecharge",
+     15.894381028078175
+    ],
+    [
+     "weatherball",
+     14.44388362829874
+    ],
+    [
+     "heatwave",
+     2.357962742346905
+    ],
+    [
+     "willowisp",
+     2.354330090611993
+    ]
+   ]
+  },
+  {
+   "entry": "Blastoise-Mega",
+   "species": "Blastoise",
+   "weight": 32.12404751021188,
+   "item": "Blastoisinite",
+   "ability": "Torrent",
+   "nature": "Modest",
+   "sp": {
+    "hp": 2,
+    "atk": 0,
+    "def": 0,
+    "spa": 32,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "aurasphere",
+     92.54806257982933
+    ],
+    [
+     "shellsmash",
+     85.33011726801355
+    ],
+    [
+     "darkpulse",
+     68.14702525964896
+    ],
+    [
+     "terrainpulse",
+     51.445165216345025
+    ],
+    [
+     "waterpulse",
+     45.5513663398656
+    ],
+    [
+     "waterspout",
+     17.144169018796372
+    ],
+    [
+     "icebeam",
+     17.006912137209913
+    ],
+    [
+     "aquajet",
+     7.746058119707893
+    ],
+    [
+     "dragonpulse",
+     6.5843082514259414
+    ],
+    [
+     "hydropump",
+     3.496723031033266
+    ]
+   ]
+  },
+  {
+   "entry": "Swampert-Mega",
+   "species": "Swampert",
+   "weight": 31.33148242494487,
+   "item": "Swampertite",
+   "ability": "Torrent",
+   "nature": "Adamant",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "icepunch",
+     99.86873858549508
+    ],
+    [
+     "wavecrash",
+     97.85092926807965
+    ],
+    [
+     "earthquake",
+     97.4843885896166
+    ],
+    [
+     "flipturn",
+     87.42289028311106
+    ],
+    [
+     "raindance",
+     7.881062244226465
+    ],
+    [
+     "highhorsepower",
+     2.24670353568292
+    ],
+    [
+     "waterfall",
+     1.5976483797078236
+    ],
+    [
+     "poisonjab",
+     1.1237536244188733
+    ],
+    [
+     "substitute",
+     0.892015567203009
+    ],
+    [
+     "superpower",
+     0.8424492276607328
+    ]
+   ]
+  },
+  {
+   "entry": "Grimmsnarl",
+   "species": "Grimmsnarl",
+   "weight": 31.652761783946488,
+   "item": "Light Clay",
+   "ability": "Prankster",
+   "nature": "Careful",
+   "sp": {
+    "hp": 32,
+    "atk": 2,
+    "def": 0,
+    "spa": 0,
+    "spd": 32,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "partingshot",
+     89.32328672027194
+    ],
+    [
+     "reflect",
+     89.05369717851482
+    ],
+    [
+     "lightscreen",
+     88.76718912157777
+    ],
+    [
+     "spiritbreak",
+     82.21806153156248
+    ],
+    [
+     "taunt",
+     19.361835274094478
+    ],
+    [
+     "foulplay",
+     16.83372362540921
+    ],
+    [
+     "suckerpunch",
+     4.844786719313705
+    ],
+    [
+     "bulkup",
+     3.6884116920762415
+    ],
+    [
+     "crunch",
+     3.294375424341713
+    ],
+    [
+     "fakeout",
+     1.334835496213551
+    ]
+   ]
+  },
+  {
+   "entry": "Metagross-Mega",
+   "species": "Metagross",
+   "weight": 32.07437150912791,
+   "item": "Metagrossite",
+   "ability": "Clear Body",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "bulletpunch",
+     85.64610081167827
+    ],
+    [
+     "psychicfangs",
+     71.16158884865119
+    ],
+    [
+     "icepunch",
+     64.832294472095
+    ],
+    [
+     "earthquake",
+     63.916587347231875
+    ],
+    [
+     "thunderpunch",
+     27.44066163303062
+    ],
+    [
+     "meteormash",
+     17.35098024374486
+    ],
+    [
+     "ironhead",
+     14.04867209487373
+    ],
+    [
+     "hammerarm",
+     13.49890864715712
+    ],
+    [
+     "steelroller",
+     9.072783686562424
+    ],
+    [
+     "explosion",
+     7.341304975934141
+    ]
+   ]
+  },
+  {
+   "entry": "Pelipper",
+   "species": "Pelipper",
+   "weight": 30.60439243467949,
+   "item": "Damp Rock",
+   "ability": "Drizzle",
+   "nature": "Relaxed",
+   "sp": {
+    "hp": 32,
+    "atk": 0,
+    "def": 23,
+    "spa": 0,
+    "spd": 11,
+    "spe": 0
+   },
+   "moves": [
+    [
+     "hurricane",
+     98.5024986471763
+    ],
+    [
+     "uturn",
+     88.22649249427457
+    ],
+    [
+     "surf",
+     56.0880651113383
+    ],
+    [
+     "icebeam",
+     55.818518908211686
+    ],
+    [
+     "weatherball",
+     35.55093195068228
+    ],
+    [
+     "tailwind",
+     33.74848614359363
+    ],
+    [
+     "roost",
+     18.00545849708939
+    ],
+    [
+     "hydropump",
+     6.721258737323494
+    ],
+    [
+     "icywind",
+     1.2666352631720028
+    ],
+    [
+     "chillingwater",
+     1.2200739805903786
+    ]
+   ]
+  },
+  {
+   "entry": "Absol-Mega-Z",
+   "species": "Absol",
+   "weight": 30.48375291078345,
+   "item": "Absolite Z",
+   "ability": "Pressure",
+   "nature": "Jolly",
+   "sp": {
+    "hp": 2,
+    "atk": 32,
+    "def": 0,
+    "spa": 0,
+    "spd": 0,
+    "spe": 32
+   },
+   "moves": [
+    [
+     "shadowclaw",
+     93.6600778464638
+    ],
+    [
+     "closecombat",
+     71.26835483487675
+    ],
+    [
+     "swordsdance",
+     68.5217748957997
+    ],
+    [
+     "nightslash",
+     47.141267848913486
+    ],
+    [
+     "suckerpunch",
+     44.44189235910942
+    ],
+    [
+     "psychocut",
+     26.26963409110592
+    ],
+    [
+     "rocktomb",
+     8.563030487817018
+    ],
+    [
+     "shadowsneak",
+     8.076460849561265
+    ],
+    [
+     "playrough",
+     7.873340092766509
+    ],
+    [
+     "xscissor",
+     6.902942394044222
+    ]
+   ]
+  }
+ ]
+}

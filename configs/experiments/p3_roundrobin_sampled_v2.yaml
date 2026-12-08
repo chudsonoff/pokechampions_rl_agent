@@ -1,0 +1,47 @@
+# Phase 3 dataset v2: every heuristic bot, plus epsilon-randomized versions of
+# max_damage and speed_switch, in a round robin over the 20 training teams of the
+# sampled_v2 pool (teams/singles_6v6/sampled_v2, scripts/build_teams.py --sample 25
+# --seed 0 --out-dir teams/singles_6v6/sampled_v2); sampled_20..24 are held out for
+# evaluation and must stay out of every training set. Bring-3-of-6: each bot brings a
+# uniformly random 3 at team preview (BaseBot.teampreview).
+# 5 bots -> 10 pairings x 800 games = 8000 games. With mirrors there are 20 x 20 = 400
+# team assignments, so each is played twice per pairing.
+# Replaces p3_roundrobin_sampled_small (v1 pool, 3 bots) as the training dataset; fit
+# win models on it with --priors teams/singles_6v6/sampled_v2/priors.json.
+battle_format: gen9championsbssregmc
+seed: 0
+n_games: 800
+concurrency: 4
+bots:
+  - random
+  - max_damage
+  - label: max_damage_eps
+    type: max_damage
+    params:
+      epsilon: 0.3
+  - speed_switch
+  - label: speed_switch_eps
+    type: speed_switch
+    params:
+      epsilon: 0.3
+teams:
+  - teams/singles_6v6/sampled_v2/sampled_00.txt
+  - teams/singles_6v6/sampled_v2/sampled_01.txt
+  - teams/singles_6v6/sampled_v2/sampled_02.txt
+  - teams/singles_6v6/sampled_v2/sampled_03.txt
+  - teams/singles_6v6/sampled_v2/sampled_04.txt
+  - teams/singles_6v6/sampled_v2/sampled_05.txt
+  - teams/singles_6v6/sampled_v2/sampled_06.txt
+  - teams/singles_6v6/sampled_v2/sampled_07.txt
+  - teams/singles_6v6/sampled_v2/sampled_08.txt
+  - teams/singles_6v6/sampled_v2/sampled_09.txt
+  - teams/singles_6v6/sampled_v2/sampled_10.txt
+  - teams/singles_6v6/sampled_v2/sampled_11.txt
+  - teams/singles_6v6/sampled_v2/sampled_12.txt
+  - teams/singles_6v6/sampled_v2/sampled_13.txt
+  - teams/singles_6v6/sampled_v2/sampled_14.txt
+  - teams/singles_6v6/sampled_v2/sampled_15.txt
+  - teams/singles_6v6/sampled_v2/sampled_16.txt
+  - teams/singles_6v6/sampled_v2/sampled_17.txt
+  - teams/singles_6v6/sampled_v2/sampled_18.txt
+  - teams/singles_6v6/sampled_v2/sampled_19.txt

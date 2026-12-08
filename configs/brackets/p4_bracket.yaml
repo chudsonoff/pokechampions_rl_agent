@@ -1,0 +1,43 @@
+# Final agent tournament: 8-entrant single-elimination bracket, best of 5 (all five
+# games played), every game a mirror match on held-out team sampled_22 (the highest
+# win rate of the held-out teams in p3_speed_switch_smoke, 53.1% excluding mirrors).
+# Bracket positions are a shuffle seeded with `seed`. Run with
+#   python scripts/bracket.py configs/brackets/p4_bracket.yaml
+# The learned agents use wide-feature value functions fitted on
+# p3_roundrobin_sampled_v2 (6400 training games): Monte Carlo or TD(0.8), logistic
+# regression (searched at depth 1) or the 64x64 network (depth 2). The wide logistic
+# TD(0.8) model is refitted at step size 1 (scripts/train_win_model.py --alpha 1),
+# since the grid's default of 2 diverges on the wide features.
+name: p4_bracket
+battle_format: gen9championsbssregmc
+seed: 0
+team: teams/singles_6v6/sampled_v2/sampled_22.txt
+games_per_series: 5
+concurrency: 4
+game_timeout_s: 900
+entrants:
+  - random
+  - max_damage
+  - label: max_damage_eps0.1
+    type: max_damage
+    params:
+      epsilon: 0.1
+  - speed_switch
+  - label: mc_logistic_d1
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_v2/value_grid/win_model_wide.joblib
+  - label: td_logistic_d1
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_v2/win_model_wide_td0.8.joblib
+  - label: td_net_d2
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_v2/value_grid/win_model_wide_net_td0.8.joblib
+      depth: 2
+  - label: mc_net_d2
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_v2/value_grid/win_model_wide_net.joblib
+      depth: 2

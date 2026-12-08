@@ -1,0 +1,39 @@
+# Bring-3-of-6 dataset, small version: the heuristic bots in a round robin over 20 of
+# the 25 sampled 6-Pokemon teams (teams/singles_6v6/sampled, scripts/build_teams.py
+# --sample 25 --seed 0); sampled_20..24 are held out for evaluating on unseen teams.
+# Each bot brings a uniformly random 3 at team preview (BaseBot.teampreview). Every
+# ordered pair of distinct teams is played once per bot pairing (380 assignments).
+# Purpose: check that the team-independent win model (--features generic) trains.
+battle_format: gen9championsbssregmc
+seed: 0
+n_games: 380
+mirror_matches: false
+concurrency: 3
+bots:
+  - random
+  - max_damage
+  - label: max_damage_eps
+    type: max_damage
+    params:
+      epsilon: 0.3
+teams:
+  - teams/singles_6v6/sampled/sampled_00.txt
+  - teams/singles_6v6/sampled/sampled_01.txt
+  - teams/singles_6v6/sampled/sampled_02.txt
+  - teams/singles_6v6/sampled/sampled_03.txt
+  - teams/singles_6v6/sampled/sampled_04.txt
+  - teams/singles_6v6/sampled/sampled_05.txt
+  - teams/singles_6v6/sampled/sampled_06.txt
+  - teams/singles_6v6/sampled/sampled_07.txt
+  - teams/singles_6v6/sampled/sampled_08.txt
+  - teams/singles_6v6/sampled/sampled_09.txt
+  - teams/singles_6v6/sampled/sampled_10.txt
+  - teams/singles_6v6/sampled/sampled_11.txt
+  - teams/singles_6v6/sampled/sampled_12.txt
+  - teams/singles_6v6/sampled/sampled_13.txt
+  - teams/singles_6v6/sampled/sampled_14.txt
+  - teams/singles_6v6/sampled/sampled_15.txt
+  - teams/singles_6v6/sampled/sampled_16.txt
+  - teams/singles_6v6/sampled/sampled_17.txt
+  - teams/singles_6v6/sampled/sampled_18.txt
+  - teams/singles_6v6/sampled/sampled_19.txt

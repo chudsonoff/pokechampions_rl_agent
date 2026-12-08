@@ -1,0 +1,59 @@
+Primarina @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 28 HP / 28 Def / 10 Spe
+Modest Nature
+- Encore
+- Aqua Jet
+- Moonblast
+- Sparkling Aria
+
+Greninja @ Focus Sash
+Ability: Protean
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Mud Shot
+- Surf
+- Ice Beam
+- Sludge Wave
+
+Aegislash @ Spell Tag
+Ability: Stance Change
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Poltergeist
+- Shadow Sneak
+- King's Shield
+- Iron Head
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Draco Meteor
+- Earthquake
+- Dragon Dance
+- Double-Edge
+
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Dragon Tail
+- Rock Tomb
+- Outrage
+- Earthquake
+
+Baxcalibur @ Life Orb
+Ability: Thermal Exchange
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Ice Shard
+- Icicle Crash
+- Glaive Rush
+- Earthquake

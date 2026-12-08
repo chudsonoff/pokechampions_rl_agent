@@ -1,0 +1,959 @@
+{
+  "stem": "gen9championsbssregmc_1760_2026-09",
+  "seed": 0,
+  "team_size": 6,
+  "min_weight": 30.0,
+  "top_n_moves": 10,
+  "teams": {
+    "sampled_00": {
+      "Baxcalibur": [
+        "Ice Shard",
+        "Icicle Crash",
+        "Glaive Rush",
+        "Icicle Spear"
+      ],
+      "Garchomp": [
+        "Poison Jab",
+        "Earthquake",
+        "Rock Slide",
+        "Dragon Tail"
+      ],
+      "Salamence-Mega": [
+        "Roost",
+        "Double-Edge",
+        "Flamethrower",
+        "Dragon Dance"
+      ],
+      "Primarina": [
+        "Sparkling Aria",
+        "Aqua Jet",
+        "Moonblast",
+        "Encore"
+      ],
+      "Aegislash": [
+        "Swords Dance",
+        "Shadow Ball",
+        "Poltergeist",
+        "King's Shield"
+      ],
+      "Volcarona": [
+        "Substitute",
+        "Will-O-Wisp",
+        "Giga Drain",
+        "Morning Sun"
+      ]
+    },
+    "sampled_01": {
+      "Ninetales-Alola": [
+        "Encore",
+        "Moonblast",
+        "Snowscape",
+        "Aurora Veil"
+      ],
+      "Archaludon": [
+        "Flash Cannon",
+        "Thunderbolt",
+        "Roar",
+        "Draco Meteor"
+      ],
+      "Primarina": [
+        "Sparkling Aria",
+        "Flip Turn",
+        "Moonblast",
+        "Encore"
+      ],
+      "Corviknight": [
+        "Roost",
+        "Defog",
+        "Iron Head",
+        "U-turn"
+      ],
+      "Meowscarada": [
+        "U-turn",
+        "Flower Trick",
+        "Triple Axel",
+        "Knock Off"
+      ],
+      "Garchomp": [
+        "Dragon Tail",
+        "Poison Jab",
+        "Earthquake",
+        "Stealth Rock"
+      ]
+    },
+    "sampled_02": {
+      "Hippowdon": [
+        "Earthquake",
+        "Slack Off",
+        "Yawn",
+        "Stealth Rock"
+      ],
+      "Primarina": [
+        "Aqua Jet",
+        "Surf",
+        "Sparkling Aria",
+        "Rest"
+      ],
+      "Salamence-Mega": [
+        "Dragon Dance",
+        "Earthquake",
+        "Draco Meteor",
+        "Outrage"
+      ],
+      "Baxcalibur": [
+        "Dragon Dance",
+        "Glaive Rush",
+        "Icicle Crash",
+        "Ice Shard"
+      ],
+      "Archaludon": [
+        "Flash Cannon",
+        "Dragon Tail",
+        "Thunderbolt",
+        "Dark Pulse"
+      ],
+      "Rotom-Wash": [
+        "Will-O-Wisp",
+        "Thunder Wave",
+        "Volt Switch",
+        "Thunderbolt"
+      ]
+    },
+    "sampled_03": {
+      "Charizard-Mega-Y": [
+        "Solar Beam",
+        "Weather Ball",
+        "Air Slash",
+        "Overheat"
+      ],
+      "Grimmsnarl": [
+        "Light Screen",
+        "Parting Shot",
+        "Taunt",
+        "Foul Play"
+      ],
+      "Gholdengo": [
+        "Make It Rain",
+        "Nasty Plot",
+        "Shadow Ball",
+        "Dazzling Gleam"
+      ],
+      "Pawmot": [
+        "Double Shock",
+        "Ice Punch",
+        "Close Combat",
+        "Revival Blessing"
+      ],
+      "Pelipper": [
+        "Ice Beam",
+        "Hurricane",
+        "Tailwind",
+        "Surf"
+      ],
+      "Cinderace": [
+        "Sucker Punch",
+        "Pyro Ball",
+        "U-turn",
+        "High Jump Kick"
+      ]
+    },
+    "sampled_04": {
+      "Golisopod-Mega": [
+        "Swords Dance",
+        "First Impression",
+        "Iron Head",
+        "Leech Life"
+      ],
+      "Archaludon": [
+        "Flash Cannon",
+        "Stealth Rock",
+        "Dragon Tail",
+        "Thunderbolt"
+      ],
+      "Pelipper": [
+        "U-turn",
+        "Surf",
+        "Tailwind",
+        "Ice Beam"
+      ],
+      "Ninetales-Alola": [
+        "Draining Kiss",
+        "Freeze-Dry",
+        "Encore",
+        "Blizzard"
+      ],
+      "Garchomp": [
+        "Poison Jab",
+        "Earthquake",
+        "Outrage",
+        "Fire Fang"
+      ],
+      "Gholdengo": [
+        "Shadow Ball",
+        "Recover",
+        "Make It Rain",
+        "Focus Blast"
+      ]
+    },
+    "sampled_05": {
+      "Salamence-Mega": [
+        "Hyper Voice",
+        "Double-Edge",
+        "Fire Blast",
+        "Earthquake"
+      ],
+      "Hippowdon": [
+        "Whirlwind",
+        "Yawn",
+        "Earthquake",
+        "Slack Off"
+      ],
+      "Primarina": [
+        "Flip Turn",
+        "Sparkling Aria",
+        "Moonblast",
+        "Perish Song"
+      ],
+      "Corviknight": [
+        "U-turn",
+        "Roost",
+        "Brave Bird",
+        "Defog"
+      ],
+      "Garchomp": [
+        "Rock Tomb",
+        "Fire Fang",
+        "Rock Slide",
+        "Outrage"
+      ],
+      "Aegislash": [
+        "Close Combat",
+        "Shadow Sneak",
+        "King's Shield",
+        "Sacred Sword"
+      ]
+    },
+    "sampled_06": {
+      "Glimmora": [
+        "Power Gem",
+        "Sludge Wave",
+        "Mud Shot",
+        "Stealth Rock"
+      ],
+      "Primarina": [
+        "Draining Kiss",
+        "Aqua Jet",
+        "Moonblast",
+        "Calm Mind"
+      ],
+      "Golisopod-Mega": [
+        "Bulk Up",
+        "Leech Life",
+        "First Impression",
+        "Iron Head"
+      ],
+      "Cinderace": [
+        "Gunk Shot",
+        "Pyro Ball",
+        "U-turn",
+        "Sucker Punch"
+      ],
+      "Baxcalibur": [
+        "Icicle Spear",
+        "Earthquake",
+        "Ice Shard",
+        "Swords Dance"
+      ],
+      "Rillaboom": [
+        "Grassy Glide",
+        "High Horsepower",
+        "U-turn",
+        "Drum Beating"
+      ]
+    },
+    "sampled_07": {
+      "Salamence-Mega": [
+        "Flamethrower",
+        "Double-Edge",
+        "Earthquake",
+        "Dragon Dance"
+      ],
+      "Hippowdon": [
+        "Slack Off",
+        "Stealth Rock",
+        "Yawn",
+        "Earthquake"
+      ],
+      "Rotom-Wash": [
+        "Will-O-Wisp",
+        "Volt Switch",
+        "Thunderbolt",
+        "Hydro Pump"
+      ],
+      "Archaludon": [
+        "Thunderbolt",
+        "Dragon Tail",
+        "Draco Meteor",
+        "Electro Shot"
+      ],
+      "Cinderace": [
+        "Pyro Ball",
+        "Sucker Punch",
+        "Gunk Shot",
+        "Electro Ball"
+      ],
+      "Indeedee": [
+        "Expanding Force",
+        "Trick",
+        "Healing Wish",
+        "Mystical Fire"
+      ]
+    },
+    "sampled_08": {
+      "Kingambit": [
+        "Kowtow Cleave",
+        "Sucker Punch",
+        "Throat Chop",
+        "Low Kick"
+      ],
+      "Ninetales-Alola": [
+        "Encore",
+        "Freeze-Dry",
+        "Moonblast",
+        "Aurora Veil"
+      ],
+      "Glimmora": [
+        "Mud Shot",
+        "Sludge Bomb",
+        "Mortal Spin",
+        "Stealth Rock"
+      ],
+      "Charizard-Mega-Y": [
+        "Overheat",
+        "Solar Beam",
+        "Roost",
+        "Dragon Pulse"
+      ],
+      "Gholdengo": [
+        "Nasty Plot",
+        "Shadow Ball",
+        "Make It Rain",
+        "Recover"
+      ],
+      "Pawmot": [
+        "Ice Punch",
+        "Mach Punch",
+        "Double Shock",
+        "Close Combat"
+      ]
+    },
+    "sampled_09": {
+      "Indeedee": [
+        "Mystical Fire",
+        "Healing Wish",
+        "Trick Room",
+        "Encore"
+      ],
+      "Metagross-Mega": [
+        "Meteor Mash",
+        "Earthquake",
+        "Psychic Fangs",
+        "Thunder Punch"
+      ],
+      "Pawmot": [
+        "Close Combat",
+        "Double Shock",
+        "Ice Punch",
+        "Revival Blessing"
+      ],
+      "Basculegion": [
+        "Wave Crash",
+        "Aqua Jet",
+        "Last Respects",
+        "Flip Turn"
+      ],
+      "Pelipper": [
+        "Hurricane",
+        "Roost",
+        "Ice Beam",
+        "Tailwind"
+      ],
+      "Cinderace": [
+        "Sucker Punch",
+        "Gunk Shot",
+        "Pyro Ball",
+        "U-turn"
+      ]
+    },
+    "sampled_10": {
+      "Rillaboom": [
+        "Grassy Glide",
+        "High Horsepower",
+        "Knock Off",
+        "Wood Hammer"
+      ],
+      "Kingambit": [
+        "Iron Head",
+        "Sucker Punch",
+        "Low Kick",
+        "Kowtow Cleave"
+      ],
+      "Basculegion": [
+        "Last Respects",
+        "Flip Turn",
+        "Aqua Jet",
+        "Wave Crash"
+      ],
+      "Volcarona": [
+        "Bug Buzz",
+        "Quiver Dance",
+        "Morning Sun",
+        "Fiery Dance"
+      ],
+      "Absol-Mega-Z": [
+        "Shadow Claw",
+        "Sucker Punch",
+        "Swords Dance",
+        "Close Combat"
+      ],
+      "Archaludon": [
+        "Dragon Pulse",
+        "Draco Meteor",
+        "Flash Cannon",
+        "Thunderbolt"
+      ]
+    },
+    "sampled_11": {
+      "Primarina": [
+        "Moonblast",
+        "Encore",
+        "Calm Mind",
+        "Aqua Jet"
+      ],
+      "Greninja": [
+        "Toxic Spikes",
+        "Ice Beam",
+        "Sludge Wave",
+        "Surf"
+      ],
+      "Rillaboom": [
+        "U-turn",
+        "Superpower",
+        "Drum Beating",
+        "Grassy Glide"
+      ],
+      "Mimikyu": [
+        "Swords Dance",
+        "Shadow Claw",
+        "Play Rough",
+        "Shadow Sneak"
+      ],
+      "Golisopod-Mega": [
+        "Drill Run",
+        "Aqua Jet",
+        "First Impression",
+        "Iron Head"
+      ],
+      "Basculegion": [
+        "Flip Turn",
+        "Wave Crash",
+        "Aqua Jet",
+        "Last Respects"
+      ]
+    },
+    "sampled_12": {
+      "Salamence-Mega": [
+        "Dragon Dance",
+        "Earthquake",
+        "Double-Edge",
+        "Flamethrower"
+      ],
+      "Primarina": [
+        "Aqua Jet",
+        "Encore",
+        "Moonblast",
+        "Sparkling Aria"
+      ],
+      "Rillaboom": [
+        "High Horsepower",
+        "U-turn",
+        "Grassy Glide",
+        "Wood Hammer"
+      ],
+      "Garchomp": [
+        "Rock Slide",
+        "Earthquake",
+        "Scale Shot",
+        "Poison Jab"
+      ],
+      "Cinderace": [
+        "High Jump Kick",
+        "Gunk Shot",
+        "Sucker Punch",
+        "U-turn"
+      ],
+      "Hippowdon": [
+        "Whirlwind",
+        "Earthquake",
+        "Slack Off",
+        "Yawn"
+      ]
+    },
+    "sampled_13": {
+      "Archaludon": [
+        "Thunderbolt",
+        "Aura Sphere",
+        "Draco Meteor",
+        "Dragon Tail"
+      ],
+      "Golisopod-Mega": [
+        "Iron Head",
+        "U-turn",
+        "Bulk Up",
+        "Close Combat"
+      ],
+      "Gholdengo": [
+        "Dazzling Gleam",
+        "Nasty Plot",
+        "Trick",
+        "Recover"
+      ],
+      "Cinderace": [
+        "U-turn",
+        "Sucker Punch",
+        "High Jump Kick",
+        "Pyro Ball"
+      ],
+      "Primarina": [
+        "Aqua Jet",
+        "Moonblast",
+        "Calm Mind",
+        "Sparkling Aria"
+      ],
+      "Garchomp": [
+        "Outrage",
+        "Dragon Tail",
+        "Rock Tomb",
+        "Spikes"
+      ]
+    },
+    "sampled_14": {
+      "Primarina": [
+        "Encore",
+        "Sparkling Aria",
+        "Aqua Jet",
+        "Moonblast"
+      ],
+      "Mimikyu": [
+        "Play Rough",
+        "Shadow Claw",
+        "Swords Dance",
+        "Shadow Sneak"
+      ],
+      "Lucario-Mega-Z": [
+        "Focus Blast",
+        "Dark Pulse",
+        "Flash Cannon",
+        "Steel Beam"
+      ],
+      "Baxcalibur": [
+        "Ice Shard",
+        "Glaive Rush",
+        "Earthquake",
+        "Icicle Crash"
+      ],
+      "Glimmora": [
+        "Mud Shot",
+        "Mortal Spin",
+        "Sludge Wave",
+        "Stealth Rock"
+      ],
+      "Corviknight": [
+        "Body Press",
+        "Iron Defense",
+        "Bulk Up",
+        "U-turn"
+      ]
+    },
+    "sampled_15": {
+      "Primarina": [
+        "Encore",
+        "Aqua Jet",
+        "Moonblast",
+        "Sparkling Aria"
+      ],
+      "Greninja": [
+        "Mud Shot",
+        "Surf",
+        "Ice Beam",
+        "Sludge Wave"
+      ],
+      "Aegislash": [
+        "Poltergeist",
+        "Shadow Sneak",
+        "King's Shield",
+        "Iron Head"
+      ],
+      "Salamence-Mega": [
+        "Draco Meteor",
+        "Earthquake",
+        "Dragon Dance",
+        "Double-Edge"
+      ],
+      "Garchomp": [
+        "Dragon Tail",
+        "Rock Tomb",
+        "Outrage",
+        "Earthquake"
+      ],
+      "Baxcalibur": [
+        "Ice Shard",
+        "Icicle Crash",
+        "Glaive Rush",
+        "Earthquake"
+      ]
+    },
+    "sampled_16": {
+      "Corviknight": [
+        "Iron Defense",
+        "U-turn",
+        "Body Press",
+        "Taunt"
+      ],
+      "Meowscarada": [
+        "Triple Axel",
+        "U-turn",
+        "Flower Trick",
+        "Thunder Punch"
+      ],
+      "Garchomp": [
+        "Swords Dance",
+        "Earthquake",
+        "Stealth Rock",
+        "Rock Tomb"
+      ],
+      "Gholdengo": [
+        "Shadow Ball",
+        "Dazzling Gleam",
+        "Thunderbolt",
+        "Focus Blast"
+      ],
+      "Archaludon": [
+        "Flash Cannon",
+        "Stealth Rock",
+        "Dragon Tail",
+        "Roar"
+      ],
+      "Glimmora": [
+        "Stealth Rock",
+        "Energy Ball",
+        "Earth Power",
+        "Sludge Bomb"
+      ]
+    },
+    "sampled_17": {
+      "Lucario-Mega-Z": [
+        "Flash Cannon",
+        "Vacuum Wave",
+        "Dark Pulse",
+        "Nasty Plot"
+      ],
+      "Garchomp": [
+        "Rock Tomb",
+        "Dragon Tail",
+        "Stone Edge",
+        "Poison Jab"
+      ],
+      "Hippowdon": [
+        "Slack Off",
+        "Earthquake",
+        "Yawn",
+        "Stealth Rock"
+      ],
+      "Meowscarada": [
+        "Triple Axel",
+        "Knock Off",
+        "Flower Trick",
+        "Toxic Spikes"
+      ],
+      "Primarina": [
+        "Calm Mind",
+        "Sparkling Aria",
+        "Aqua Jet",
+        "Encore"
+      ],
+      "Gholdengo": [
+        "Recover",
+        "Shadow Ball",
+        "Make It Rain",
+        "Thunderbolt"
+      ]
+    },
+    "sampled_18": {
+      "Rillaboom": [
+        "Wood Hammer",
+        "Grassy Glide",
+        "Drum Beating",
+        "U-turn"
+      ],
+      "Sneasler": [
+        "Throat Chop",
+        "Swords Dance",
+        "Dire Claw",
+        "Acrobatics"
+      ],
+      "Meowscarada": [
+        "Flower Trick",
+        "Triple Axel",
+        "Knock Off",
+        "U-turn"
+      ],
+      "Golisopod-Mega": [
+        "Leech Life",
+        "Iron Head",
+        "Swords Dance",
+        "First Impression"
+      ],
+      "Garchomp": [
+        "Stealth Rock",
+        "Outrage",
+        "Earthquake",
+        "Rock Tomb"
+      ],
+      "Gholdengo": [
+        "Shadow Ball",
+        "Make It Rain",
+        "Trick",
+        "Nasty Plot"
+      ]
+    },
+    "sampled_19": {
+      "Hippowdon": [
+        "Whirlwind",
+        "Stealth Rock",
+        "Yawn",
+        "Earthquake"
+      ],
+      "Mimikyu": [
+        "Play Rough",
+        "Swords Dance",
+        "Trick Room",
+        "Shadow Claw"
+      ],
+      "Basculegion": [
+        "Flip Turn",
+        "Wave Crash",
+        "Aqua Jet",
+        "Last Respects"
+      ],
+      "Pawmot": [
+        "Ice Punch",
+        "Revival Blessing",
+        "Mach Punch",
+        "Double Shock"
+      ],
+      "Primarina": [
+        "Moonblast",
+        "Encore",
+        "Calm Mind",
+        "Aqua Jet"
+      ],
+      "Lucario-Mega-Z": [
+        "Dark Pulse",
+        "Flash Cannon",
+        "Nasty Plot",
+        "Steel Beam"
+      ]
+    },
+    "sampled_20": {
+      "Salamence-Mega": [
+        "Roost",
+        "Earthquake",
+        "Draco Meteor",
+        "Double-Edge"
+      ],
+      "Gholdengo": [
+        "Shadow Ball",
+        "Recover",
+        "Nasty Plot",
+        "Make It Rain"
+      ],
+      "Archaludon": [
+        "Draco Meteor",
+        "Roar",
+        "Electro Shot",
+        "Thunderbolt"
+      ],
+      "Mimikyu": [
+        "Swords Dance",
+        "Shadow Sneak",
+        "Trick Room",
+        "Shadow Claw"
+      ],
+      "Primarina": [
+        "Sparkling Aria",
+        "Surf",
+        "Moonblast",
+        "Aqua Jet"
+      ],
+      "Rillaboom": [
+        "Grassy Glide",
+        "Knock Off",
+        "High Horsepower",
+        "Wood Hammer"
+      ]
+    },
+    "sampled_21": {
+      "Gholdengo": [
+        "Recover",
+        "Make It Rain",
+        "Nasty Plot",
+        "Shadow Ball"
+      ],
+      "Ninetales-Alola": [
+        "Freeze-Dry",
+        "Encore",
+        "Blizzard",
+        "Aurora Veil"
+      ],
+      "Salamence-Mega": [
+        "Draco Meteor",
+        "Double-Edge",
+        "Flamethrower",
+        "Hyper Voice"
+      ],
+      "Garchomp": [
+        "Earthquake",
+        "Dragon Tail",
+        "Rock Tomb",
+        "Poison Jab"
+      ],
+      "Indeedee": [
+        "Trick",
+        "Expanding Force",
+        "Healing Wish",
+        "Mystical Fire"
+      ],
+      "Baxcalibur": [
+        "Earthquake",
+        "Ice Shard",
+        "Glaive Rush",
+        "Icicle Crash"
+      ]
+    },
+    "sampled_22": {
+      "Golisopod-Mega": [
+        "Iron Head",
+        "First Impression",
+        "Close Combat",
+        "Sucker Punch"
+      ],
+      "Archaludon": [
+        "Flash Cannon",
+        "Electro Shot",
+        "Thunderbolt",
+        "Draco Meteor"
+      ],
+      "Pelipper": [
+        "Ice Beam",
+        "U-turn",
+        "Hurricane",
+        "Surf"
+      ],
+      "Basculegion": [
+        "Flip Turn",
+        "Aqua Jet",
+        "Wave Crash",
+        "Last Respects"
+      ],
+      "Sneasler": [
+        "Close Combat",
+        "Dire Claw",
+        "Throat Chop",
+        "Acrobatics"
+      ],
+      "Primarina": [
+        "Aqua Jet",
+        "Moonblast",
+        "Calm Mind",
+        "Sparkling Aria"
+      ]
+    },
+    "sampled_23": {
+      "Pelipper": [
+        "Surf",
+        "Hurricane",
+        "Roost",
+        "U-turn"
+      ],
+      "Archaludon": [
+        "Stealth Rock",
+        "Flash Cannon",
+        "Dragon Tail",
+        "Thunderbolt"
+      ],
+      "Greninja": [
+        "Surf",
+        "Mud Shot",
+        "Hydro Pump",
+        "Toxic Spikes"
+      ],
+      "Salamence-Mega": [
+        "Flamethrower",
+        "Hyper Voice",
+        "Roost",
+        "Double-Edge"
+      ],
+      "Basculegion": [
+        "Last Respects",
+        "Aqua Jet",
+        "Wave Crash",
+        "Flip Turn"
+      ],
+      "Ninetales-Alola": [
+        "Aurora Veil",
+        "Moonblast",
+        "Blizzard",
+        "Freeze-Dry"
+      ]
+    },
+    "sampled_24": {
+      "Mimikyu": [
+        "Destiny Bond",
+        "Shadow Sneak",
+        "Drain Punch",
+        "Swords Dance"
+      ],
+      "Archaludon": [
+        "Draco Meteor",
+        "Electro Shot",
+        "Stealth Rock",
+        "Flash Cannon"
+      ],
+      "Greninja": [
+        "Toxic Spikes",
+        "Ice Beam",
+        "Sludge Wave",
+        "U-turn"
+      ],
+      "Gholdengo": [
+        "Recover",
+        "Shadow Ball",
+        "Thunderbolt",
+        "Make It Rain"
+      ],
+      "Baxcalibur": [
+        "Earthquake",
+        "Icicle Crash",
+        "Ice Shard",
+        "Icicle Spear"
+      ],
+      "Rillaboom": [
+        "Grassy Glide",
+        "Knock Off",
+        "High Horsepower",
+        "U-turn"
+      ]
+    }
+  }
+}

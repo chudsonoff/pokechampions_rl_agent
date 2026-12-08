@@ -1,0 +1,720 @@
+{
+ "bracket": "results\\p4_seeded\\bracket.json",
+ "champion": "td_net_d2",
+ "series": [
+  {
+   "bot_a": "mc_net_d2",
+   "bot_b": "random",
+   "wins_a": 47.0,
+   "wins_b": 4.0,
+   "games": 51,
+   "winner": "mc_net_d2",
+   "results_dir": "p4_seeded_r1",
+   "deciders": []
+  },
+  {
+   "bot_a": "td_net_d2",
+   "bot_b": "max_damage_eps0.1",
+   "wins_a": 33.0,
+   "wins_b": 18.0,
+   "games": 51,
+   "winner": "td_net_d2",
+   "results_dir": "p4_seeded_r1",
+   "deciders": []
+  },
+  {
+   "bot_a": "td_logistic_d1",
+   "bot_b": "speed_switch",
+   "wins_a": 31.0,
+   "wins_b": 20.0,
+   "games": 51,
+   "winner": "td_logistic_d1",
+   "results_dir": "p4_seeded_r1",
+   "deciders": []
+  },
+  {
+   "bot_a": "mc_logistic_d1",
+   "bot_b": "max_damage",
+   "wins_a": 20.0,
+   "wins_b": 31.0,
+   "games": 51,
+   "winner": "max_damage",
+   "results_dir": "p4_seeded_r1",
+   "deciders": []
+  },
+  {
+   "bot_a": "mc_net_d2",
+   "bot_b": "td_net_d2",
+   "wins_a": 20.0,
+   "wins_b": 31.0,
+   "games": 51,
+   "winner": "td_net_d2",
+   "results_dir": "p4_seeded_r2",
+   "deciders": []
+  },
+  {
+   "bot_a": "td_logistic_d1",
+   "bot_b": "max_damage",
+   "wins_a": 27.0,
+   "wins_b": 24.0,
+   "games": 51,
+   "winner": "td_logistic_d1",
+   "results_dir": "p4_seeded_r2",
+   "deciders": []
+  },
+  {
+   "bot_a": "td_net_d2",
+   "bot_b": "td_logistic_d1",
+   "wins_a": 31.0,
+   "wins_b": 20.0,
+   "games": 51,
+   "winner": "td_net_d2",
+   "results_dir": "p4_seeded_r3",
+   "deciders": []
+  }
+ ],
+ "games": 665,
+ "games_by_stage": {
+  "bracket": 357,
+  "seeding": 308
+ },
+ "seeding": {
+  "config": "configs/experiments/p4_seeded_seeding.yaml",
+  "games_per_pair": 11,
+  "standings": [
+   {
+    "entrant": "mc_net_d2",
+    "series_won": 6.0,
+    "head_to_head": 1.0,
+    "games_won": 51.0,
+    "seed": 1
+   },
+   {
+    "entrant": "td_logistic_d1",
+    "series_won": 6.0,
+    "head_to_head": 0.0,
+    "games_won": 47.0,
+    "seed": 2
+   },
+   {
+    "entrant": "mc_logistic_d1",
+    "series_won": 5.0,
+    "head_to_head": 0,
+    "games_won": 46.0,
+    "seed": 3
+   },
+   {
+    "entrant": "td_net_d2",
+    "series_won": 4.0,
+    "head_to_head": 0,
+    "games_won": 42.0,
+    "seed": 4
+   },
+   {
+    "entrant": "max_damage_eps0.1",
+    "series_won": 3.0,
+    "head_to_head": 1.0,
+    "games_won": 38.0,
+    "seed": 5
+   },
+   {
+    "entrant": "max_damage",
+    "series_won": 3.0,
+    "head_to_head": 0.0,
+    "games_won": 41.0,
+    "seed": 6
+   },
+   {
+    "entrant": "speed_switch",
+    "series_won": 1.0,
+    "head_to_head": 0,
+    "games_won": 35.0,
+    "seed": 7
+   },
+   {
+    "entrant": "random",
+    "series_won": 0.0,
+    "head_to_head": 0,
+    "games_won": 8.0,
+    "seed": 8
+   }
+  ]
+ },
+ "game_record": [
+  {
+   "bot": "max_damage",
+   "sum": 96.0,
+   "count": 179
+  },
+  {
+   "bot": "max_damage_eps0.1",
+   "sum": 56.0,
+   "count": 128
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "sum": 66.0,
+   "count": 128
+  },
+  {
+   "bot": "mc_net_d2",
+   "sum": 118.0,
+   "count": 179
+  },
+  {
+   "bot": "random",
+   "sum": 12.0,
+   "count": 128
+  },
+  {
+   "bot": "speed_switch",
+   "sum": 55.0,
+   "count": 128
+  },
+  {
+   "bot": "td_logistic_d1",
+   "sum": 125.0,
+   "count": 230
+  },
+  {
+   "bot": "td_net_d2",
+   "sum": 137.0,
+   "count": 230
+  }
+ ],
+ "error_games": 0,
+ "turns_per_game": [
+  {
+   "bot": "max_damage",
+   "count": 179.0,
+   "mean": 8.36,
+   "std": 2.97,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 9.0,
+   "max": 29.0
+  },
+  {
+   "bot": "max_damage_eps0.1",
+   "count": 128.0,
+   "mean": 8.06,
+   "std": 2.12,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 9.0,
+   "max": 18.0
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "count": 128.0,
+   "mean": 8.85,
+   "std": 4.52,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 10.0,
+   "max": 46.0
+  },
+  {
+   "bot": "mc_net_d2",
+   "count": 179.0,
+   "mean": 9.37,
+   "std": 4.6,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 9.0,
+   "75%": 11.0,
+   "max": 46.0
+  },
+  {
+   "bot": "random",
+   "count": 128.0,
+   "mean": 9.18,
+   "std": 2.93,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 9.0,
+   "75%": 11.0,
+   "max": 20.0
+  },
+  {
+   "bot": "speed_switch",
+   "count": 128.0,
+   "mean": 8.55,
+   "std": 2.44,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 10.0,
+   "max": 20.0
+  },
+  {
+   "bot": "td_logistic_d1",
+   "count": 230.0,
+   "mean": 9.05,
+   "std": 3.96,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 10.0,
+   "max": 40.0
+  },
+  {
+   "bot": "td_net_d2",
+   "count": 230.0,
+   "mean": 8.83,
+   "std": 3.44,
+   "min": 4.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 10.0,
+   "max": 34.0
+  }
+ ],
+ "decision_ms": [
+  {
+   "bot": "max_damage",
+   "count": 1811.0,
+   "mean": 0.072,
+   "std": 0.041,
+   "min": 0.007,
+   "50%": 0.078,
+   "90%": 0.106,
+   "max": 0.807
+  },
+  {
+   "bot": "max_damage_eps0.1",
+   "count": 1261.0,
+   "mean": 0.063,
+   "std": 0.037,
+   "min": 0.005,
+   "50%": 0.07,
+   "90%": 0.108,
+   "max": 0.181
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "count": 1336.0,
+   "mean": 51.435,
+   "std": 32.716,
+   "min": 0.683,
+   "50%": 52.373,
+   "90%": 91.538,
+   "max": 293.893
+  },
+  {
+   "bot": "mc_net_d2",
+   "count": 1915.0,
+   "mean": 399.405,
+   "std": 263.872,
+   "min": 1.782,
+   "50%": 405.166,
+   "90%": 716.098,
+   "max": 3346.038
+  },
+  {
+   "bot": "random",
+   "count": 1486.0,
+   "mean": 0.013,
+   "std": 0.008,
+   "min": 0.004,
+   "50%": 0.012,
+   "90%": 0.018,
+   "max": 0.191
+  },
+  {
+   "bot": "speed_switch",
+   "count": 1304.0,
+   "mean": 0.108,
+   "std": 0.044,
+   "min": 0.027,
+   "50%": 0.103,
+   "90%": 0.167,
+   "max": 0.352
+  },
+  {
+   "bot": "td_logistic_d1",
+   "count": 2450.0,
+   "mean": 52.262,
+   "std": 31.968,
+   "min": 0.766,
+   "50%": 55.248,
+   "90%": 90.042,
+   "max": 365.685
+  },
+  {
+   "bot": "td_net_d2",
+   "count": 2381.0,
+   "mean": 359.839,
+   "std": 253.627,
+   "min": 0.885,
+   "50%": 355.399,
+   "90%": 667.865,
+   "max": 3203.856
+  }
+ ],
+ "decision_ms_by_turn": [
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 1,
+   "median": 82.9990005493164,
+   "count": 128
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 2,
+   "median": 65.21499633789062,
+   "count": 128
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 3,
+   "median": 66.89299774169922,
+   "count": 128
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 4,
+   "median": 60.819000244140625,
+   "count": 127
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 5,
+   "median": 56.51900100708008,
+   "count": 125
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 6,
+   "median": 54.59700012207031,
+   "count": 116
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 7,
+   "median": 49.49800109863281,
+   "count": 98
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 8,
+   "median": 50.86199951171875,
+   "count": 75
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 9,
+   "median": 45.56100082397461,
+   "count": 57
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 10,
+   "median": 44.935001373291016,
+   "count": 37
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 11,
+   "median": 51.7140007019043,
+   "count": 25
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 12,
+   "median": 44.0260009765625,
+   "count": 15
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 13,
+   "median": 35.125,
+   "count": 11
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 14,
+   "median": 34.35200119018555,
+   "count": 8
+  },
+  {
+   "bot": "mc_logistic_d1",
+   "turn": 15,
+   "median": 27.878999710083008,
+   "count": 6
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 1,
+   "median": 527.9879760742188,
+   "count": 179
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 2,
+   "median": 553.927001953125,
+   "count": 179
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 3,
+   "median": 584.1209716796875,
+   "count": 179
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 4,
+   "median": 534.4509887695312,
+   "count": 178
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 5,
+   "median": 468.0780029296875,
+   "count": 171
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 6,
+   "median": 422.6239929199219,
+   "count": 164
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 7,
+   "median": 380.2799987792969,
+   "count": 146
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 8,
+   "median": 347.1910095214844,
+   "count": 123
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 9,
+   "median": 321.7170104980469,
+   "count": 100
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 10,
+   "median": 315.76300048828125,
+   "count": 74
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 11,
+   "median": 215.05099487304688,
+   "count": 46
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 12,
+   "median": 185.32699584960938,
+   "count": 29
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 13,
+   "median": 237.1300048828125,
+   "count": 19
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 14,
+   "median": 313.2179870605469,
+   "count": 11
+  },
+  {
+   "bot": "mc_net_d2",
+   "turn": 15,
+   "median": 281.9150085449219,
+   "count": 10
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 1,
+   "median": 81.36499786376953,
+   "count": 230
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 2,
+   "median": 70.26499938964844,
+   "count": 230
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 3,
+   "median": 68.2030029296875,
+   "count": 230
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 4,
+   "median": 65.09400177001953,
+   "count": 228
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 5,
+   "median": 62.034000396728516,
+   "count": 225
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 6,
+   "median": 58.72999954223633,
+   "count": 211
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 7,
+   "median": 53.7869987487793,
+   "count": 189
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 8,
+   "median": 48.81399917602539,
+   "count": 155
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 9,
+   "median": 46.42599868774414,
+   "count": 114
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 10,
+   "median": 45.35599899291992,
+   "count": 83
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 11,
+   "median": 40.26900100708008,
+   "count": 49
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 12,
+   "median": 42.79100036621094,
+   "count": 30
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 13,
+   "median": 48.84000015258789,
+   "count": 17
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 14,
+   "median": 46.32699966430664,
+   "count": 10
+  },
+  {
+   "bot": "td_logistic_d1",
+   "turn": 15,
+   "median": 36.957000732421875,
+   "count": 8
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 1,
+   "median": 536.3410034179688,
+   "count": 230
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 2,
+   "median": 538.8829956054688,
+   "count": 230
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 3,
+   "median": 490.6910095214844,
+   "count": 230
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 4,
+   "median": 459.3999938964844,
+   "count": 230
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 5,
+   "median": 405.93701171875,
+   "count": 223
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 6,
+   "median": 375.0660095214844,
+   "count": 205
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 7,
+   "median": 313.5899963378906,
+   "count": 188
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 8,
+   "median": 328.56500244140625,
+   "count": 155
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 9,
+   "median": 296.17498779296875,
+   "count": 112
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 10,
+   "median": 320.2139892578125,
+   "count": 79
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 11,
+   "median": 216.98599243164062,
+   "count": 50
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 12,
+   "median": 126.51799774169922,
+   "count": 30
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 13,
+   "median": 227.82400512695312,
+   "count": 11
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 14,
+   "median": 190.8000030517578,
+   "count": 6
+  },
+  {
+   "bot": "td_net_d2",
+   "turn": 15,
+   "median": 138.80999755859375,
+   "count": 5
+  }
+ ]
+}

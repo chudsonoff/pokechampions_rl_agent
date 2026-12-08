@@ -1,0 +1,59 @@
+Hippowdon @ Sitrus Berry
+Ability: Sand Stream
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- Slack Off
+- Yawn
+- Earthquake
+- Whirlwind
+
+Golisopod @ Golisopite
+Ability: Emergency Exit
+Level: 50
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- U-turn
+- Drill Run
+- Iron Head
+- Leech Life
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 50
+EVs: 29 HP / 18 SpA / 11 SpD / 8 Spe
+Modest Nature
+- Recover
+- Nasty Plot
+- Make It Rain
+- Shadow Ball
+
+Archaludon @ Leftovers
+Ability: Stamina
+Level: 50
+EVs: 32 HP / 13 Def / 18 SpD / 3 Spe
+Bold Nature
+- Draco Meteor
+- Stealth Rock
+- Dragon Pulse
+- Flash Cannon
+
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Scale Shot
+- Dragon Tail
+- Rock Tomb
+- Earthquake
+
+Mimikyu @ Life Orb
+Ability: Disguise
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Shadow Claw
+- Shadow Sneak
+- Wood Hammer
+- Play Rough

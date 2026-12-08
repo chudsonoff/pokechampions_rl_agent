@@ -1,0 +1,1419 @@
+{
+ "results_dir": "results\\p3_roundrobin_sampled_v2",
+ "scheduled_games": 8000,
+ "ok_games": 8000,
+ "error_games": 0,
+ "ties": 0,
+ "teams": 20,
+ "decisions": 197370,
+ "random_decisions": 23789,
+ "mean_turns": 10.561625,
+ "median_turns": 10.0,
+ "voluntary_switch_rate": {
+  "max_damage": 0.0049,
+  "max_damage_eps": 0.0742,
+  "random": 0.2045,
+  "speed_switch": 0.1624,
+  "speed_switch_eps": 0.2158
+ },
+ "bot_vs_bot": [
+  {
+   "bot": "max_damage",
+   "opp_bot": "max_damage_eps",
+   "wins": 488.0,
+   "games": 800,
+   "rate": 0.61,
+   "ci_low": 0.5758,
+   "ci_high": 0.6432
+  },
+  {
+   "bot": "max_damage",
+   "opp_bot": "random",
+   "wins": 703.0,
+   "games": 800,
+   "rate": 0.8788,
+   "ci_low": 0.8543,
+   "ci_high": 0.8996
+  },
+  {
+   "bot": "max_damage",
+   "opp_bot": "speed_switch",
+   "wins": 463.0,
+   "games": 800,
+   "rate": 0.5788,
+   "ci_low": 0.5442,
+   "ci_high": 0.6125
+  },
+  {
+   "bot": "max_damage",
+   "opp_bot": "speed_switch_eps",
+   "wins": 530.0,
+   "games": 800,
+   "rate": 0.6625,
+   "ci_low": 0.629,
+   "ci_high": 0.6944
+  },
+  {
+   "bot": "max_damage_eps",
+   "opp_bot": "max_damage",
+   "wins": 312.0,
+   "games": 800,
+   "rate": 0.39,
+   "ci_low": 0.3568,
+   "ci_high": 0.4242
+  },
+  {
+   "bot": "max_damage_eps",
+   "opp_bot": "random",
+   "wins": 662.0,
+   "games": 800,
+   "rate": 0.8275,
+   "ci_low": 0.7998,
+   "ci_high": 0.8521
+  },
+  {
+   "bot": "max_damage_eps",
+   "opp_bot": "speed_switch",
+   "wins": 372.0,
+   "games": 800,
+   "rate": 0.465,
+   "ci_low": 0.4307,
+   "ci_high": 0.4996
+  },
+  {
+   "bot": "max_damage_eps",
+   "opp_bot": "speed_switch_eps",
+   "wins": 468.0,
+   "games": 800,
+   "rate": 0.585,
+   "ci_low": 0.5505,
+   "ci_high": 0.6187
+  },
+  {
+   "bot": "random",
+   "opp_bot": "max_damage",
+   "wins": 97.0,
+   "games": 800,
+   "rate": 0.1212,
+   "ci_low": 0.1004,
+   "ci_high": 0.1457
+  },
+  {
+   "bot": "random",
+   "opp_bot": "max_damage_eps",
+   "wins": 138.0,
+   "games": 800,
+   "rate": 0.1725,
+   "ci_low": 0.1479,
+   "ci_high": 0.2002
+  },
+  {
+   "bot": "random",
+   "opp_bot": "speed_switch",
+   "wins": 135.0,
+   "games": 800,
+   "rate": 0.1688,
+   "ci_low": 0.1444,
+   "ci_high": 0.1963
+  },
+  {
+   "bot": "random",
+   "opp_bot": "speed_switch_eps",
+   "wins": 214.0,
+   "games": 800,
+   "rate": 0.2675,
+   "ci_low": 0.238,
+   "ci_high": 0.2992
+  },
+  {
+   "bot": "speed_switch",
+   "opp_bot": "max_damage",
+   "wins": 337.0,
+   "games": 800,
+   "rate": 0.4212,
+   "ci_low": 0.3875,
+   "ci_high": 0.4558
+  },
+  {
+   "bot": "speed_switch",
+   "opp_bot": "max_damage_eps",
+   "wins": 428.0,
+   "games": 800,
+   "rate": 0.535,
+   "ci_low": 0.5004,
+   "ci_high": 0.5693
+  },
+  {
+   "bot": "speed_switch",
+   "opp_bot": "random",
+   "wins": 665.0,
+   "games": 800,
+   "rate": 0.8312,
+   "ci_low": 0.8037,
+   "ci_high": 0.8556
+  },
+  {
+   "bot": "speed_switch",
+   "opp_bot": "speed_switch_eps",
+   "wins": 496.0,
+   "games": 800,
+   "rate": 0.62,
+   "ci_low": 0.5859,
+   "ci_high": 0.653
+  },
+  {
+   "bot": "speed_switch_eps",
+   "opp_bot": "max_damage",
+   "wins": 270.0,
+   "games": 800,
+   "rate": 0.3375,
+   "ci_low": 0.3056,
+   "ci_high": 0.371
+  },
+  {
+   "bot": "speed_switch_eps",
+   "opp_bot": "max_damage_eps",
+   "wins": 332.0,
+   "games": 800,
+   "rate": 0.415,
+   "ci_low": 0.3813,
+   "ci_high": 0.4495
+  },
+  {
+   "bot": "speed_switch_eps",
+   "opp_bot": "random",
+   "wins": 586.0,
+   "games": 800,
+   "rate": 0.7325,
+   "ci_low": 0.7008,
+   "ci_high": 0.762
+  },
+  {
+   "bot": "speed_switch_eps",
+   "opp_bot": "speed_switch",
+   "wins": 304.0,
+   "games": 800,
+   "rate": 0.38,
+   "ci_low": 0.347,
+   "ci_high": 0.4141
+  }
+ ],
+ "bot_overall": [
+  {
+   "bot": "max_damage",
+   "wins": 2184.0,
+   "games": 3200,
+   "rate": 0.6825,
+   "ci_low": 0.6662,
+   "ci_high": 0.6984
+  },
+  {
+   "bot": "max_damage_eps",
+   "wins": 1814.0,
+   "games": 3200,
+   "rate": 0.5669,
+   "ci_low": 0.5496,
+   "ci_high": 0.584
+  },
+  {
+   "bot": "random",
+   "wins": 584.0,
+   "games": 3200,
+   "rate": 0.1825,
+   "ci_low": 0.1695,
+   "ci_high": 0.1963
+  },
+  {
+   "bot": "speed_switch",
+   "wins": 1926.0,
+   "games": 3200,
+   "rate": 0.6019,
+   "ci_low": 0.5848,
+   "ci_high": 0.6187
+  },
+  {
+   "bot": "speed_switch_eps",
+   "wins": 1492.0,
+   "games": 3200,
+   "rate": 0.4662,
+   "ci_low": 0.449,
+   "ci_high": 0.4836
+  }
+ ],
+ "team_overall": [
+  {
+   "team": "sampled_13",
+   "wins": 423.0,
+   "games": 760,
+   "rate": 0.5566,
+   "ci_low": 0.5211,
+   "ci_high": 0.5915
+  },
+  {
+   "team": "sampled_04",
+   "wins": 419.0,
+   "games": 760,
+   "rate": 0.5513,
+   "ci_low": 0.5158,
+   "ci_high": 0.5863
+  },
+  {
+   "team": "sampled_07",
+   "wins": 418.0,
+   "games": 760,
+   "rate": 0.55,
+   "ci_low": 0.5145,
+   "ci_high": 0.585
+  },
+  {
+   "team": "sampled_10",
+   "wins": 405.0,
+   "games": 760,
+   "rate": 0.5329,
+   "ci_low": 0.4973,
+   "ci_high": 0.5681
+  },
+  {
+   "team": "sampled_08",
+   "wins": 404.0,
+   "games": 760,
+   "rate": 0.5316,
+   "ci_low": 0.496,
+   "ci_high": 0.5668
+  },
+  {
+   "team": "sampled_06",
+   "wins": 404.0,
+   "games": 760,
+   "rate": 0.5316,
+   "ci_low": 0.496,
+   "ci_high": 0.5668
+  },
+  {
+   "team": "sampled_14",
+   "wins": 400.0,
+   "games": 760,
+   "rate": 0.5263,
+   "ci_low": 0.4908,
+   "ci_high": 0.5616
+  },
+  {
+   "team": "sampled_15",
+   "wins": 396.0,
+   "games": 760,
+   "rate": 0.5211,
+   "ci_low": 0.4855,
+   "ci_high": 0.5564
+  },
+  {
+   "team": "sampled_16",
+   "wins": 396.0,
+   "games": 760,
+   "rate": 0.5211,
+   "ci_low": 0.4855,
+   "ci_high": 0.5564
+  },
+  {
+   "team": "sampled_18",
+   "wins": 389.0,
+   "games": 760,
+   "rate": 0.5118,
+   "ci_low": 0.4763,
+   "ci_high": 0.5472
+  },
+  {
+   "team": "sampled_11",
+   "wins": 385.0,
+   "games": 760,
+   "rate": 0.5066,
+   "ci_low": 0.4711,
+   "ci_high": 0.542
+  },
+  {
+   "team": "sampled_12",
+   "wins": 385.0,
+   "games": 760,
+   "rate": 0.5066,
+   "ci_low": 0.4711,
+   "ci_high": 0.542
+  },
+  {
+   "team": "sampled_17",
+   "wins": 376.0,
+   "games": 760,
+   "rate": 0.4947,
+   "ci_low": 0.4593,
+   "ci_high": 0.5302
+  },
+  {
+   "team": "sampled_02",
+   "wins": 375.0,
+   "games": 760,
+   "rate": 0.4934,
+   "ci_low": 0.458,
+   "ci_high": 0.5289
+  },
+  {
+   "team": "sampled_01",
+   "wins": 369.0,
+   "games": 760,
+   "rate": 0.4855,
+   "ci_low": 0.4502,
+   "ci_high": 0.521
+  },
+  {
+   "team": "sampled_03",
+   "wins": 356.0,
+   "games": 760,
+   "rate": 0.4684,
+   "ci_low": 0.4332,
+   "ci_high": 0.504
+  },
+  {
+   "team": "sampled_00",
+   "wins": 353.0,
+   "games": 760,
+   "rate": 0.4645,
+   "ci_low": 0.4293,
+   "ci_high": 0.5
+  },
+  {
+   "team": "sampled_09",
+   "wins": 328.0,
+   "games": 760,
+   "rate": 0.4316,
+   "ci_low": 0.3968,
+   "ci_high": 0.467
+  },
+  {
+   "team": "sampled_05",
+   "wins": 324.0,
+   "games": 760,
+   "rate": 0.4263,
+   "ci_low": 0.3916,
+   "ci_high": 0.4618
+  },
+  {
+   "team": "sampled_19",
+   "wins": 295.0,
+   "games": 760,
+   "rate": 0.3882,
+   "ci_low": 0.3542,
+   "ci_high": 0.4233
+  }
+ ],
+ "team_by_bot": [
+  {
+   "team": "sampled_00",
+   "bot": "max_damage",
+   "wins": 101.0,
+   "games": 152,
+   "rate": 0.6645,
+   "ci_low": 0.5862,
+   "ci_high": 0.7347
+  },
+  {
+   "team": "sampled_00",
+   "bot": "max_damage_eps",
+   "wins": 83.0,
+   "games": 152,
+   "rate": 0.5461,
+   "ci_low": 0.4667,
+   "ci_high": 0.6231
+  },
+  {
+   "team": "sampled_00",
+   "bot": "random",
+   "wins": 20.0,
+   "games": 152,
+   "rate": 0.1316,
+   "ci_low": 0.0868,
+   "ci_high": 0.1945
+  },
+  {
+   "team": "sampled_00",
+   "bot": "speed_switch",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_00",
+   "bot": "speed_switch_eps",
+   "wins": 59.0,
+   "games": 152,
+   "rate": 0.3882,
+   "ci_low": 0.3144,
+   "ci_high": 0.4675
+  },
+  {
+   "team": "sampled_01",
+   "bot": "max_damage",
+   "wins": 105.0,
+   "games": 152,
+   "rate": 0.6908,
+   "ci_low": 0.6134,
+   "ci_high": 0.7588
+  },
+  {
+   "team": "sampled_01",
+   "bot": "max_damage_eps",
+   "wins": 86.0,
+   "games": 152,
+   "rate": 0.5658,
+   "ci_low": 0.4863,
+   "ci_high": 0.642
+  },
+  {
+   "team": "sampled_01",
+   "bot": "random",
+   "wins": 22.0,
+   "games": 152,
+   "rate": 0.1447,
+   "ci_low": 0.0976,
+   "ci_high": 0.2094
+  },
+  {
+   "team": "sampled_01",
+   "bot": "speed_switch",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_01",
+   "bot": "speed_switch_eps",
+   "wins": 66.0,
+   "games": 152,
+   "rate": 0.4342,
+   "ci_low": 0.358,
+   "ci_high": 0.5137
+  },
+  {
+   "team": "sampled_02",
+   "bot": "max_damage",
+   "wins": 104.0,
+   "games": 152,
+   "rate": 0.6842,
+   "ci_low": 0.6065,
+   "ci_high": 0.7528
+  },
+  {
+   "team": "sampled_02",
+   "bot": "max_damage_eps",
+   "wins": 82.0,
+   "games": 152,
+   "rate": 0.5395,
+   "ci_low": 0.4602,
+   "ci_high": 0.6168
+  },
+  {
+   "team": "sampled_02",
+   "bot": "random",
+   "wins": 30.0,
+   "games": 152,
+   "rate": 0.1974,
+   "ci_low": 0.1419,
+   "ci_high": 0.2678
+  },
+  {
+   "team": "sampled_02",
+   "bot": "speed_switch",
+   "wins": 94.0,
+   "games": 152,
+   "rate": 0.6184,
+   "ci_low": 0.5392,
+   "ci_high": 0.6918
+  },
+  {
+   "team": "sampled_02",
+   "bot": "speed_switch_eps",
+   "wins": 65.0,
+   "games": 152,
+   "rate": 0.4276,
+   "ci_low": 0.3517,
+   "ci_high": 0.5071
+  },
+  {
+   "team": "sampled_03",
+   "bot": "max_damage",
+   "wins": 89.0,
+   "games": 152,
+   "rate": 0.5855,
+   "ci_low": 0.506,
+   "ci_high": 0.6608
+  },
+  {
+   "team": "sampled_03",
+   "bot": "max_damage_eps",
+   "wins": 76.0,
+   "games": 152,
+   "rate": 0.5,
+   "ci_low": 0.4215,
+   "ci_high": 0.5785
+  },
+  {
+   "team": "sampled_03",
+   "bot": "random",
+   "wins": 32.0,
+   "games": 152,
+   "rate": 0.2105,
+   "ci_low": 0.1533,
+   "ci_high": 0.2821
+  },
+  {
+   "team": "sampled_03",
+   "bot": "speed_switch",
+   "wins": 95.0,
+   "games": 152,
+   "rate": 0.625,
+   "ci_low": 0.5458,
+   "ci_high": 0.698
+  },
+  {
+   "team": "sampled_03",
+   "bot": "speed_switch_eps",
+   "wins": 64.0,
+   "games": 152,
+   "rate": 0.4211,
+   "ci_low": 0.3455,
+   "ci_high": 0.5005
+  },
+  {
+   "team": "sampled_04",
+   "bot": "max_damage",
+   "wins": 105.0,
+   "games": 152,
+   "rate": 0.6908,
+   "ci_low": 0.6134,
+   "ci_high": 0.7588
+  },
+  {
+   "team": "sampled_04",
+   "bot": "max_damage_eps",
+   "wins": 91.0,
+   "games": 152,
+   "rate": 0.5987,
+   "ci_low": 0.5193,
+   "ci_high": 0.6732
+  },
+  {
+   "team": "sampled_04",
+   "bot": "random",
+   "wins": 31.0,
+   "games": 152,
+   "rate": 0.2039,
+   "ci_low": 0.1476,
+   "ci_high": 0.2749
+  },
+  {
+   "team": "sampled_04",
+   "bot": "speed_switch",
+   "wins": 104.0,
+   "games": 152,
+   "rate": 0.6842,
+   "ci_low": 0.6065,
+   "ci_high": 0.7528
+  },
+  {
+   "team": "sampled_04",
+   "bot": "speed_switch_eps",
+   "wins": 88.0,
+   "games": 152,
+   "rate": 0.5789,
+   "ci_low": 0.4995,
+   "ci_high": 0.6545
+  },
+  {
+   "team": "sampled_05",
+   "bot": "max_damage",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_05",
+   "bot": "max_damage_eps",
+   "wins": 80.0,
+   "games": 152,
+   "rate": 0.5263,
+   "ci_low": 0.4473,
+   "ci_high": 0.6041
+  },
+  {
+   "team": "sampled_05",
+   "bot": "random",
+   "wins": 29.0,
+   "games": 152,
+   "rate": 0.1908,
+   "ci_low": 0.1363,
+   "ci_high": 0.2606
+  },
+  {
+   "team": "sampled_05",
+   "bot": "speed_switch",
+   "wins": 68.0,
+   "games": 152,
+   "rate": 0.4474,
+   "ci_low": 0.3706,
+   "ci_high": 0.5267
+  },
+  {
+   "team": "sampled_05",
+   "bot": "speed_switch_eps",
+   "wins": 57.0,
+   "games": 152,
+   "rate": 0.375,
+   "ci_low": 0.302,
+   "ci_high": 0.4542
+  },
+  {
+   "team": "sampled_06",
+   "bot": "max_damage",
+   "wins": 111.0,
+   "games": 152,
+   "rate": 0.7303,
+   "ci_low": 0.6547,
+   "ci_high": 0.7945
+  },
+  {
+   "team": "sampled_06",
+   "bot": "max_damage_eps",
+   "wins": 86.0,
+   "games": 152,
+   "rate": 0.5658,
+   "ci_low": 0.4863,
+   "ci_high": 0.642
+  },
+  {
+   "team": "sampled_06",
+   "bot": "random",
+   "wins": 37.0,
+   "games": 152,
+   "rate": 0.2434,
+   "ci_low": 0.1821,
+   "ci_high": 0.3174
+  },
+  {
+   "team": "sampled_06",
+   "bot": "speed_switch",
+   "wins": 102.0,
+   "games": 152,
+   "rate": 0.6711,
+   "ci_low": 0.593,
+   "ci_high": 0.7407
+  },
+  {
+   "team": "sampled_06",
+   "bot": "speed_switch_eps",
+   "wins": 68.0,
+   "games": 152,
+   "rate": 0.4474,
+   "ci_low": 0.3706,
+   "ci_high": 0.5267
+  },
+  {
+   "team": "sampled_07",
+   "bot": "max_damage",
+   "wins": 115.0,
+   "games": 152,
+   "rate": 0.7566,
+   "ci_low": 0.6826,
+   "ci_high": 0.8179
+  },
+  {
+   "team": "sampled_07",
+   "bot": "max_damage_eps",
+   "wins": 96.0,
+   "games": 152,
+   "rate": 0.6316,
+   "ci_low": 0.5525,
+   "ci_high": 0.7041
+  },
+  {
+   "team": "sampled_07",
+   "bot": "random",
+   "wins": 21.0,
+   "games": 152,
+   "rate": 0.1382,
+   "ci_low": 0.0922,
+   "ci_high": 0.202
+  },
+  {
+   "team": "sampled_07",
+   "bot": "speed_switch",
+   "wins": 105.0,
+   "games": 152,
+   "rate": 0.6908,
+   "ci_low": 0.6134,
+   "ci_high": 0.7588
+  },
+  {
+   "team": "sampled_07",
+   "bot": "speed_switch_eps",
+   "wins": 81.0,
+   "games": 152,
+   "rate": 0.5329,
+   "ci_low": 0.4537,
+   "ci_high": 0.6104
+  },
+  {
+   "team": "sampled_08",
+   "bot": "max_damage",
+   "wins": 105.0,
+   "games": 152,
+   "rate": 0.6908,
+   "ci_low": 0.6134,
+   "ci_high": 0.7588
+  },
+  {
+   "team": "sampled_08",
+   "bot": "max_damage_eps",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_08",
+   "bot": "random",
+   "wins": 35.0,
+   "games": 152,
+   "rate": 0.2303,
+   "ci_low": 0.1705,
+   "ci_high": 0.3033
+  },
+  {
+   "team": "sampled_08",
+   "bot": "speed_switch",
+   "wins": 95.0,
+   "games": 152,
+   "rate": 0.625,
+   "ci_low": 0.5458,
+   "ci_high": 0.698
+  },
+  {
+   "team": "sampled_08",
+   "bot": "speed_switch_eps",
+   "wins": 79.0,
+   "games": 152,
+   "rate": 0.5197,
+   "ci_low": 0.4408,
+   "ci_high": 0.5977
+  },
+  {
+   "team": "sampled_09",
+   "bot": "max_damage",
+   "wins": 97.0,
+   "games": 152,
+   "rate": 0.6382,
+   "ci_low": 0.5592,
+   "ci_high": 0.7103
+  },
+  {
+   "team": "sampled_09",
+   "bot": "max_damage_eps",
+   "wins": 72.0,
+   "games": 152,
+   "rate": 0.4737,
+   "ci_low": 0.3959,
+   "ci_high": 0.5527
+  },
+  {
+   "team": "sampled_09",
+   "bot": "random",
+   "wins": 18.0,
+   "games": 152,
+   "rate": 0.1184,
+   "ci_low": 0.0762,
+   "ci_high": 0.1794
+  },
+  {
+   "team": "sampled_09",
+   "bot": "speed_switch",
+   "wins": 81.0,
+   "games": 152,
+   "rate": 0.5329,
+   "ci_low": 0.4537,
+   "ci_high": 0.6104
+  },
+  {
+   "team": "sampled_09",
+   "bot": "speed_switch_eps",
+   "wins": 60.0,
+   "games": 152,
+   "rate": 0.3947,
+   "ci_low": 0.3205,
+   "ci_high": 0.4741
+  },
+  {
+   "team": "sampled_10",
+   "bot": "max_damage",
+   "wins": 107.0,
+   "games": 152,
+   "rate": 0.7039,
+   "ci_low": 0.6271,
+   "ci_high": 0.7708
+  },
+  {
+   "team": "sampled_10",
+   "bot": "max_damage_eps",
+   "wins": 91.0,
+   "games": 152,
+   "rate": 0.5987,
+   "ci_low": 0.5193,
+   "ci_high": 0.6732
+  },
+  {
+   "team": "sampled_10",
+   "bot": "random",
+   "wins": 43.0,
+   "games": 152,
+   "rate": 0.2829,
+   "ci_low": 0.2173,
+   "ci_high": 0.3592
+  },
+  {
+   "team": "sampled_10",
+   "bot": "speed_switch",
+   "wins": 89.0,
+   "games": 152,
+   "rate": 0.5855,
+   "ci_low": 0.506,
+   "ci_high": 0.6608
+  },
+  {
+   "team": "sampled_10",
+   "bot": "speed_switch_eps",
+   "wins": 75.0,
+   "games": 152,
+   "rate": 0.4934,
+   "ci_low": 0.4151,
+   "ci_high": 0.5721
+  },
+  {
+   "team": "sampled_11",
+   "bot": "max_damage",
+   "wins": 108.0,
+   "games": 152,
+   "rate": 0.7105,
+   "ci_low": 0.6339,
+   "ci_high": 0.7767
+  },
+  {
+   "team": "sampled_11",
+   "bot": "max_damage_eps",
+   "wins": 91.0,
+   "games": 152,
+   "rate": 0.5987,
+   "ci_low": 0.5193,
+   "ci_high": 0.6732
+  },
+  {
+   "team": "sampled_11",
+   "bot": "random",
+   "wins": 29.0,
+   "games": 152,
+   "rate": 0.1908,
+   "ci_low": 0.1363,
+   "ci_high": 0.2606
+  },
+  {
+   "team": "sampled_11",
+   "bot": "speed_switch",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_11",
+   "bot": "speed_switch_eps",
+   "wins": 67.0,
+   "games": 152,
+   "rate": 0.4408,
+   "ci_low": 0.3643,
+   "ci_high": 0.5202
+  },
+  {
+   "team": "sampled_12",
+   "bot": "max_damage",
+   "wins": 109.0,
+   "games": 152,
+   "rate": 0.7171,
+   "ci_low": 0.6408,
+   "ci_high": 0.7827
+  },
+  {
+   "team": "sampled_12",
+   "bot": "max_damage_eps",
+   "wins": 86.0,
+   "games": 152,
+   "rate": 0.5658,
+   "ci_low": 0.4863,
+   "ci_high": 0.642
+  },
+  {
+   "team": "sampled_12",
+   "bot": "random",
+   "wins": 18.0,
+   "games": 152,
+   "rate": 0.1184,
+   "ci_low": 0.0762,
+   "ci_high": 0.1794
+  },
+  {
+   "team": "sampled_12",
+   "bot": "speed_switch",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_12",
+   "bot": "speed_switch_eps",
+   "wins": 82.0,
+   "games": 152,
+   "rate": 0.5395,
+   "ci_low": 0.4602,
+   "ci_high": 0.6168
+  },
+  {
+   "team": "sampled_13",
+   "bot": "max_damage",
+   "wins": 113.0,
+   "games": 152,
+   "rate": 0.7434,
+   "ci_low": 0.6686,
+   "ci_high": 0.8063
+  },
+  {
+   "team": "sampled_13",
+   "bot": "max_damage_eps",
+   "wins": 101.0,
+   "games": 152,
+   "rate": 0.6645,
+   "ci_low": 0.5862,
+   "ci_high": 0.7347
+  },
+  {
+   "team": "sampled_13",
+   "bot": "random",
+   "wins": 22.0,
+   "games": 152,
+   "rate": 0.1447,
+   "ci_low": 0.0976,
+   "ci_high": 0.2094
+  },
+  {
+   "team": "sampled_13",
+   "bot": "speed_switch",
+   "wins": 103.0,
+   "games": 152,
+   "rate": 0.6776,
+   "ci_low": 0.5997,
+   "ci_high": 0.7468
+  },
+  {
+   "team": "sampled_13",
+   "bot": "speed_switch_eps",
+   "wins": 84.0,
+   "games": 152,
+   "rate": 0.5526,
+   "ci_low": 0.4733,
+   "ci_high": 0.6294
+  },
+  {
+   "team": "sampled_14",
+   "bot": "max_damage",
+   "wins": 107.0,
+   "games": 152,
+   "rate": 0.7039,
+   "ci_low": 0.6271,
+   "ci_high": 0.7708
+  },
+  {
+   "team": "sampled_14",
+   "bot": "max_damage_eps",
+   "wins": 87.0,
+   "games": 152,
+   "rate": 0.5724,
+   "ci_low": 0.4929,
+   "ci_high": 0.6483
+  },
+  {
+   "team": "sampled_14",
+   "bot": "random",
+   "wins": 36.0,
+   "games": 152,
+   "rate": 0.2368,
+   "ci_low": 0.1763,
+   "ci_high": 0.3104
+  },
+  {
+   "team": "sampled_14",
+   "bot": "speed_switch",
+   "wins": 94.0,
+   "games": 152,
+   "rate": 0.6184,
+   "ci_low": 0.5392,
+   "ci_high": 0.6918
+  },
+  {
+   "team": "sampled_14",
+   "bot": "speed_switch_eps",
+   "wins": 76.0,
+   "games": 152,
+   "rate": 0.5,
+   "ci_low": 0.4215,
+   "ci_high": 0.5785
+  },
+  {
+   "team": "sampled_15",
+   "bot": "max_damage",
+   "wins": 115.0,
+   "games": 152,
+   "rate": 0.7566,
+   "ci_low": 0.6826,
+   "ci_high": 0.8179
+  },
+  {
+   "team": "sampled_15",
+   "bot": "max_damage_eps",
+   "wins": 87.0,
+   "games": 152,
+   "rate": 0.5724,
+   "ci_low": 0.4929,
+   "ci_high": 0.6483
+  },
+  {
+   "team": "sampled_15",
+   "bot": "random",
+   "wins": 34.0,
+   "games": 152,
+   "rate": 0.2237,
+   "ci_low": 0.1647,
+   "ci_high": 0.2963
+  },
+  {
+   "team": "sampled_15",
+   "bot": "speed_switch",
+   "wins": 88.0,
+   "games": 152,
+   "rate": 0.5789,
+   "ci_low": 0.4995,
+   "ci_high": 0.6545
+  },
+  {
+   "team": "sampled_15",
+   "bot": "speed_switch_eps",
+   "wins": 72.0,
+   "games": 152,
+   "rate": 0.4737,
+   "ci_low": 0.3959,
+   "ci_high": 0.5527
+  },
+  {
+   "team": "sampled_16",
+   "bot": "max_damage",
+   "wins": 108.0,
+   "games": 152,
+   "rate": 0.7105,
+   "ci_low": 0.6339,
+   "ci_high": 0.7767
+  },
+  {
+   "team": "sampled_16",
+   "bot": "max_damage_eps",
+   "wins": 93.0,
+   "games": 152,
+   "rate": 0.6118,
+   "ci_low": 0.5325,
+   "ci_high": 0.6856
+  },
+  {
+   "team": "sampled_16",
+   "bot": "random",
+   "wins": 28.0,
+   "games": 152,
+   "rate": 0.1842,
+   "ci_low": 0.1306,
+   "ci_high": 0.2534
+  },
+  {
+   "team": "sampled_16",
+   "bot": "speed_switch",
+   "wins": 90.0,
+   "games": 152,
+   "rate": 0.5921,
+   "ci_low": 0.5126,
+   "ci_high": 0.667
+  },
+  {
+   "team": "sampled_16",
+   "bot": "speed_switch_eps",
+   "wins": 77.0,
+   "games": 152,
+   "rate": 0.5066,
+   "ci_low": 0.4279,
+   "ci_high": 0.5849
+  },
+  {
+   "team": "sampled_17",
+   "bot": "max_damage",
+   "wins": 105.0,
+   "games": 152,
+   "rate": 0.6908,
+   "ci_low": 0.6134,
+   "ci_high": 0.7588
+  },
+  {
+   "team": "sampled_17",
+   "bot": "max_damage_eps",
+   "wins": 82.0,
+   "games": 152,
+   "rate": 0.5395,
+   "ci_low": 0.4602,
+   "ci_high": 0.6168
+  },
+  {
+   "team": "sampled_17",
+   "bot": "random",
+   "wins": 21.0,
+   "games": 152,
+   "rate": 0.1382,
+   "ci_low": 0.0922,
+   "ci_high": 0.202
+  },
+  {
+   "team": "sampled_17",
+   "bot": "speed_switch",
+   "wins": 89.0,
+   "games": 152,
+   "rate": 0.5855,
+   "ci_low": 0.506,
+   "ci_high": 0.6608
+  },
+  {
+   "team": "sampled_17",
+   "bot": "speed_switch_eps",
+   "wins": 79.0,
+   "games": 152,
+   "rate": 0.5197,
+   "ci_low": 0.4408,
+   "ci_high": 0.5977
+  },
+  {
+   "team": "sampled_18",
+   "bot": "max_damage",
+   "wins": 96.0,
+   "games": 152,
+   "rate": 0.6316,
+   "ci_low": 0.5525,
+   "ci_high": 0.7041
+  },
+  {
+   "team": "sampled_18",
+   "bot": "max_damage_eps",
+   "wins": 99.0,
+   "games": 152,
+   "rate": 0.6513,
+   "ci_low": 0.5727,
+   "ci_high": 0.7225
+  },
+  {
+   "team": "sampled_18",
+   "bot": "random",
+   "wins": 28.0,
+   "games": 152,
+   "rate": 0.1842,
+   "ci_low": 0.1306,
+   "ci_high": 0.2534
+  },
+  {
+   "team": "sampled_18",
+   "bot": "speed_switch",
+   "wins": 91.0,
+   "games": 152,
+   "rate": 0.5987,
+   "ci_low": 0.5193,
+   "ci_high": 0.6732
+  },
+  {
+   "team": "sampled_18",
+   "bot": "speed_switch_eps",
+   "wins": 75.0,
+   "games": 152,
+   "rate": 0.4934,
+   "ci_low": 0.4151,
+   "ci_high": 0.5721
+  },
+  {
+   "team": "sampled_19",
+   "bot": "max_damage",
+   "wins": 87.0,
+   "games": 152,
+   "rate": 0.5724,
+   "ci_low": 0.4929,
+   "ci_high": 0.6483
+  },
+  {
+   "team": "sampled_19",
+   "bot": "max_damage_eps",
+   "wins": 66.0,
+   "games": 152,
+   "rate": 0.4342,
+   "ci_low": 0.358,
+   "ci_high": 0.5137
+  },
+  {
+   "team": "sampled_19",
+   "bot": "random",
+   "wins": 16.0,
+   "games": 152,
+   "rate": 0.1053,
+   "ci_low": 0.0658,
+   "ci_high": 0.1641
+  },
+  {
+   "team": "sampled_19",
+   "bot": "speed_switch",
+   "wins": 78.0,
+   "games": 152,
+   "rate": 0.5132,
+   "ci_low": 0.4344,
+   "ci_high": 0.5913
+  },
+  {
+   "team": "sampled_19",
+   "bot": "speed_switch_eps",
+   "wins": 48.0,
+   "games": 152,
+   "rate": 0.3158,
+   "ci_low": 0.2472,
+   "ci_high": 0.3935
+  }
+ ],
+ "turns_by_pairing": [
+  {
+   "pair": "Max damage vs Max damage \u03b5=0.3",
+   "count": 800.0,
+   "mean": 8.62,
+   "std": 3.67,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 10.0,
+   "max": 61.0
+  },
+  {
+   "pair": "Max damage vs Speed switch",
+   "count": 800.0,
+   "mean": 8.99,
+   "std": 3.11,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 8.0,
+   "75%": 11.0,
+   "max": 25.0
+  },
+  {
+   "pair": "Max damage vs Speed switch \u03b5=0.3",
+   "count": 800.0,
+   "mean": 9.33,
+   "std": 3.76,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 9.0,
+   "75%": 11.0,
+   "max": 48.0
+  },
+  {
+   "pair": "Max damage \u03b5=0.3 vs Speed switch",
+   "count": 800.0,
+   "mean": 9.77,
+   "std": 3.93,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 9.0,
+   "75%": 12.0,
+   "max": 58.0
+  },
+  {
+   "pair": "Max damage \u03b5=0.3 vs Speed switch \u03b5=0.3",
+   "count": 800.0,
+   "mean": 10.26,
+   "std": 3.69,
+   "min": 3.0,
+   "25%": 8.0,
+   "50%": 10.0,
+   "75%": 12.0,
+   "max": 37.0
+  },
+  {
+   "pair": "Random vs Max damage",
+   "count": 800.0,
+   "mean": 10.52,
+   "std": 4.89,
+   "min": 3.0,
+   "25%": 7.0,
+   "50%": 9.0,
+   "75%": 12.0,
+   "max": 50.0
+  },
+  {
+   "pair": "Random vs Max damage \u03b5=0.3",
+   "count": 800.0,
+   "mean": 11.68,
+   "std": 5.16,
+   "min": 3.0,
+   "25%": 9.0,
+   "50%": 11.0,
+   "75%": 14.0,
+   "max": 81.0
+  },
+  {
+   "pair": "Random vs Speed switch",
+   "count": 800.0,
+   "mean": 11.65,
+   "std": 5.17,
+   "min": 3.0,
+   "25%": 8.0,
+   "50%": 10.5,
+   "75%": 14.0,
+   "max": 42.0
+  },
+  {
+   "pair": "Random vs Speed switch \u03b5=0.3",
+   "count": 800.0,
+   "mean": 13.8,
+   "std": 5.68,
+   "min": 3.0,
+   "25%": 10.0,
+   "50%": 13.0,
+   "75%": 17.0,
+   "max": 54.0
+  },
+  {
+   "pair": "Speed switch vs Speed switch \u03b5=0.3",
+   "count": 800.0,
+   "mean": 11.0,
+   "std": 4.26,
+   "min": 3.0,
+   "25%": 8.0,
+   "50%": 10.0,
+   "75%": 13.0,
+   "max": 36.0
+  }
+ ]
+}

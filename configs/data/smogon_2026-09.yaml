@@ -1,0 +1,25 @@
+# Request plan: Smogon usage stats, September 2026, Champions Reg M-C singles.
+# Read by scripts/fetch_smogon.py, which requests exactly the URLs under `files`.
+#
+# Every request is a plain HTTPS GET with exactly the headers below: no cookies, no
+# auth, no query parameters, and no personal details (no name, email, or GitHub handle).
+#
+# Reviewed 2026-10-11: narrowed to the 1760 chaos JSON only (file name confirmed), since
+# the goal is competitive teams for bot training, not a meta analysis.
+
+source: smogon
+month: "2026-09"
+
+headers:
+  User-Agent: "pokemon-champions-rl-research/0.1 (academic project)"
+  Accept: "*/*"
+
+min_seconds_between_requests: 2
+
+files:
+  # "Chaos" JSON: per Pokémon, usage % and weighted counts of moves, items, abilities,
+  # spreads (nature + SP), teammates, and checks/counters. 1760 is the highest rating
+  # cutoff, i.e. the most competitive slice of the ladder.
+  - url: https://www.smogon.com/stats/2026-09/chaos/gen9championsbssregmc-1760.json
+    format: gen9championsbssregmc
+    cutoff: 1760

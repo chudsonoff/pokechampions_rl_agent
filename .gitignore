@@ -1,0 +1,17 @@
+/data/
+/results/
+# replay videos (tens of MB each): keep them out of git
+/analysis/replays/
+*.mp4
+
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Claude Code: project instructions and local settings
+CLAUDE.md
+.claude/

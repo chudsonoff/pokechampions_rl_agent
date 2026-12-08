@@ -1,0 +1,59 @@
+Mimikyu @ Life Orb
+Ability: Disguise
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Destiny Bond
+- Shadow Sneak
+- Drain Punch
+- Swords Dance
+
+Archaludon @ Sitrus Berry
+Ability: Stamina
+Level: 50
+EVs: 32 HP / 13 Def / 18 SpD / 3 Spe
+Bold Nature
+- Draco Meteor
+- Electro Shot
+- Stealth Rock
+- Flash Cannon
+
+Greninja @ Focus Sash
+Ability: Protean
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Toxic Spikes
+- Ice Beam
+- Sludge Wave
+- U-turn
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 50
+EVs: 29 HP / 18 SpA / 11 SpD / 8 Spe
+Modest Nature
+- Recover
+- Shadow Ball
+- Thunderbolt
+- Make It Rain
+
+Baxcalibur @ Choice Scarf
+Ability: Thermal Exchange
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Earthquake
+- Icicle Crash
+- Ice Shard
+- Icicle Spear
+
+Rillaboom @ Miracle Seed
+Ability: Grassy Surge
+Level: 50
+EVs: 32 HP / 32 Atk / 2 Spe
+Adamant Nature
+- Grassy Glide
+- Knock Off
+- High Horsepower
+- U-turn

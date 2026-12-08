@@ -1,0 +1,11 @@
+# Smoke test for the tournament harness: Random vs MaxDamage, 3v3 mirror match.
+# Checks the pipeline end to end; not an experiment result.
+#   python scripts/run_eval.py configs/experiments/smoke.yaml
+battle_format: gen9championscustomgame
+seed: 0
+n_games: 100
+bots:
+  - random
+  - max_damage
+teams:
+  - teams/singles_3v3/balance_a.txt

@@ -1,0 +1,59 @@
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Hyper Voice
+- Double-Edge
+- Fire Blast
+- Earthquake
+
+Hippowdon @ Sitrus Berry
+Ability: Sand Stream
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- Whirlwind
+- Yawn
+- Earthquake
+- Slack Off
+
+Primarina @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 28 HP / 28 Def / 10 Spe
+Modest Nature
+- Flip Turn
+- Sparkling Aria
+- Moonblast
+- Perish Song
+
+Corviknight @ Rocky Helmet
+Ability: Pressure
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- U-turn
+- Roost
+- Brave Bird
+- Defog
+
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Rock Tomb
+- Fire Fang
+- Rock Slide
+- Outrage
+
+Aegislash @ Spell Tag
+Ability: Stance Change
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Close Combat
+- Shadow Sneak
+- King's Shield
+- Sacred Sword

@@ -1,0 +1,59 @@
+Baxcalibur @ Focus Sash
+Ability: Thermal Exchange
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Ice Shard
+- Icicle Crash
+- Glaive Rush
+- Icicle Spear
+
+Garchomp @ Choice Scarf
+Ability: Rough Skin
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Poison Jab
+- Earthquake
+- Rock Slide
+- Dragon Tail
+
+Salamence @ Salamencite
+Ability: Intimidate
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Roost
+- Double-Edge
+- Flamethrower
+- Dragon Dance
+
+Primarina @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 28 HP / 28 Def / 10 Spe
+Modest Nature
+- Sparkling Aria
+- Aqua Jet
+- Moonblast
+- Encore
+
+Aegislash @ Spell Tag
+Ability: Stance Change
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Swords Dance
+- Shadow Ball
+- Poltergeist
+- King's Shield
+
+Volcarona @ Sitrus Berry
+Ability: Flame Body
+Level: 50
+EVs: 32 HP / 20 SpA / 14 Spe
+Modest Nature
+- Substitute
+- Will-O-Wisp
+- Giga Drain
+- Morning Sun

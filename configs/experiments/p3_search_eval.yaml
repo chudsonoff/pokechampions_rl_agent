@@ -1,0 +1,24 @@
+# Part 3 (RL assignment 3): the depth-1 search agent (win model fitted on
+# p3_roundrobin_balance_a) against every heuristic bot, balance_a mirror.
+# Train the model first: python scripts/train_win_model.py results/p3_roundrobin_balance_a
+battle_format: gen9championscustomgame
+seed: 2
+n_games: 300
+concurrency: 3
+bots:
+  - label: search
+    type: search
+    params:
+      model_path: results/p3_roundrobin_balance_a/win_model.joblib
+  - random
+  - max_damage
+  - label: max_damage_eps
+    type: max_damage
+    params:
+      epsilon: 0.3
+pairings:
+  - [search, random]
+  - [search, max_damage]
+  - [search, max_damage_eps]
+teams:
+  - teams/singles_3v3/balance_a.txt

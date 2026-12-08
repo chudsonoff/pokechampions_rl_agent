@@ -1,0 +1,59 @@
+Kingambit @ Black Glasses
+Ability: Supreme Overlord
+Level: 50
+EVs: 32 HP / 32 Atk / 2 SpD
+Adamant Nature
+- Kowtow Cleave
+- Sucker Punch
+- Throat Chop
+- Low Kick
+
+Ninetales-Alola @ Light Clay
+Ability: Snow Warning
+Level: 50
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Encore
+- Freeze-Dry
+- Moonblast
+- Aurora Veil
+
+Glimmora @ Focus Sash
+Ability: Toxic Debris
+Level: 50
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Mud Shot
+- Sludge Bomb
+- Mortal Spin
+- Stealth Rock
+
+Charizard @ Charizardite Y
+Ability: Solar Power
+Level: 50
+EVs: 32 HP / 13 Def / 21 SpA
+Modest Nature
+- Overheat
+- Solar Beam
+- Roost
+- Dragon Pulse
+
+Gholdengo @ Air Balloon
+Ability: Good as Gold
+Level: 50
+EVs: 29 HP / 18 SpA / 11 SpD / 8 Spe
+Modest Nature
+- Nasty Plot
+- Shadow Ball
+- Make It Rain
+- Recover
+
+Pawmot @ Life Orb
+Ability: Iron Fist
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Jolly Nature
+- Ice Punch
+- Mach Punch
+- Double Shock
+- Close Combat

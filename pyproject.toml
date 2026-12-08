@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "champions"
+version = "0.1.0"
+description = "RL battle agent and meta gap analysis for Pokémon Champions"
+requires-python = ">=3.11"
+dependencies = [
+    "poke-env>=0.16,<0.17",
+    "numpy",
+    "pyarrow",
+    "pyyaml",
+    "pandas",
+    "scikit-learn",
+    "joblib",
+]
+
+[project.optional-dependencies]
+# Neural-network value function (agents/value_net.py); CPU wheels are enough:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+nn = [
+    "torch",
+]
+dev = [
+    "matplotlib",  # scripts/report_figures.py, scripts/team_matchups.py
+    "pytest",
+    "ruff",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# Offline by default: no test needs the Showdown server. Tests that need the built
+# Showdown clone skip without it; the slowest of them only run with `pytest -m slow`.
+addopts = "-m 'not slow'"
+markers = [
+    "slow: long-running oracle checks against the Showdown clone (pytest -m slow)",
+]
+
+[tool.ruff]
+line-length = 92
+src = ["src", "tests"]

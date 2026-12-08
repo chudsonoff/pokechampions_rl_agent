@@ -1,0 +1,59 @@
+Primarina @ Leftovers
+Ability: Torrent
+Level: 50
+EVs: 28 HP / 28 Def / 10 Spe
+Modest Nature
+- Encore
+- Sparkling Aria
+- Aqua Jet
+- Moonblast
+
+Mimikyu @ Life Orb
+Ability: Disguise
+Level: 50
+EVs: 2 HP / 32 Atk / 32 Spe
+Adamant Nature
+- Play Rough
+- Shadow Claw
+- Swords Dance
+- Shadow Sneak
+
+Lucario @ Lucarionite Z
+Ability: Inner Focus
+Level: 50
+EVs: 2 HP / 32 SpA / 32 Spe
+Timid Nature
+- Focus Blast
+- Dark Pulse
+- Flash Cannon
+- Steel Beam
+
+Baxcalibur @ Focus Sash
+Ability: Thermal Exchange
+Level: 50
+EVs: 1 HP / 32 Atk / 1 SpD / 32 Spe
+Adamant Nature
+- Ice Shard
+- Glaive Rush
+- Earthquake
+- Icicle Crash
+
+Glimmora @ Air Balloon
+Ability: Toxic Debris
+Level: 50
+EVs: 1 HP / 32 SpA / 1 SpD / 32 Spe
+Timid Nature
+- Mud Shot
+- Mortal Spin
+- Sludge Wave
+- Stealth Rock
+
+Corviknight @ Rocky Helmet
+Ability: Pressure
+Level: 50
+EVs: 32 HP / 32 Def / 2 SpD
+Impish Nature
+- Body Press
+- Iron Defense
+- Bulk Up
+- U-turn

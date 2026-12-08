@@ -1,0 +1,29 @@
+# Belief search vs max_damage on the 5 held-out sampled teams (bring 3 of 6), with and
+# without the lexicographic tie-break (BeliefSearchBot tie_break). Value model: wide
+# features, logistic TD(0.5), fitted on p3_roundrobin_sampled_small (scripts/value_grid.py).
+battle_format: gen9championsbssregmc
+seed: 11
+n_games: 120
+mirror_matches: false
+concurrency: 4
+game_timeout_s: 300
+bots:
+  - label: bs_tie
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid/win_model_wide_td0.5.joblib
+  - label: bs_plain
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid/win_model_wide_td0.5.joblib
+      tie_break: false
+  - max_damage
+pairings:
+  - [bs_tie, max_damage]
+  - [bs_plain, max_damage]
+teams:
+  - teams/singles_6v6/sampled/sampled_20.txt
+  - teams/singles_6v6/sampled/sampled_21.txt
+  - teams/singles_6v6/sampled/sampled_22.txt
+  - teams/singles_6v6/sampled/sampled_23.txt
+  - teams/singles_6v6/sampled/sampled_24.txt

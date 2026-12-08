@@ -1,0 +1,23 @@
+# p3_belief_vs_maxdmg after the tie and Protect fixes (BeliefSearchBot: identical
+# actions share probability, no Protect right after a successful one; tie_break off).
+# Same v1 held-out teams, so team 24 still has the all-status Hippowdon.
+battle_format: gen9championsbssregmc
+seed: 12
+n_games: 240
+mirror_matches: false
+concurrency: 4
+game_timeout_s: 300
+bots:
+  - label: bs_fixed
+    type: belief_search
+    params:
+      model_path: results/p3_roundrobin_sampled_small/value_grid/win_model_wide_td0.5.joblib
+  - max_damage
+pairings:
+  - [bs_fixed, max_damage]
+teams:
+  - teams/singles_6v6/sampled/sampled_20.txt
+  - teams/singles_6v6/sampled/sampled_21.txt
+  - teams/singles_6v6/sampled/sampled_22.txt
+  - teams/singles_6v6/sampled/sampled_23.txt
+  - teams/singles_6v6/sampled/sampled_24.txt

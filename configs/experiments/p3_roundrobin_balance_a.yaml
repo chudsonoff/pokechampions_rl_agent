@@ -1,0 +1,17 @@
+# Part 3 (RL assignment 3) / Phase 3 dataset, smallest version: every heuristic bot in a
+# round robin on one fixed team (mirror match), with an epsilon-randomized max_damage so
+# the logged games cover actions the bots would not normally take. Turn rows carry the
+# JSON state snapshot used to fit the win-probability model.
+battle_format: gen9championscustomgame
+seed: 0
+n_games: 1000
+concurrency: 3
+bots:
+  - random
+  - max_damage
+  - label: max_damage_eps
+    type: max_damage
+    params:
+      epsilon: 0.3
+teams:
+  - teams/singles_3v3/balance_a.txt
